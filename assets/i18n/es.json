@@ -1,25 +1,61 @@
 {
+  "accessibility": {
+    "skip": "Saltar al contenido"
+  },
+
   "nav": {
     "beneficios": "Beneficios",
     "comoFunciona": "Cómo funciona",
+    "segmentos": "Para tu tienda",
     "precios": "Precios",
-    "faq": "FAQ",
+    "videos": "Videos",
+    "faq": "Preguntas frecuentes",
+    "login": "Iniciar sesión",
     "join": "Unirse"
   },
+
   "hero": {
-    "title": "Controla tu tienda de mascotas sin enredos",
-    "subtitle": "El inventario, las ventas y las alertas de stock mínimo organizadas en un solo lugar de forma simple y rápida.",
-    "cta": "Empieza gratis 14 días"
+    "tag": "PETSTOCK",
+    "title": "Controla tu stock y tus ventas sin depender de cuadernos.",
+    "subtitle": "PetStock reúne productos, inventario, ventas, proveedores y reportes para que puedas administrar tu tienda con más orden cada día.",
+    "cta": "Empieza gratis",
+    "secondary": "Ver cómo funciona →"
   },
+
+  "dashboard": {
+    "welcome": "Buenos días, Andrea",
+    "period": "Últimos 7 días",
+    "sales": "Ventas",
+    "products": "Productos",
+    "stock": "Stock",
+    "salesChart": "Ventas semanales",
+    "alertTitle": "Alerta de stock",
+    "alertText": "Revisa los productos con stock bajo."
+  },
+
+  "problem": {
+    "tag": "EL PROBLEMA",
+    "title": "Cuando el control está en papeles, los problemas aparecen tarde.",
+    "mainTitle": "Un producto se agota y el cliente se va.",
+    "mainText": "Sin una alerta visible, el faltante suele detectarse cuando ya se perdió la venta.",
+    "card2Title": "Ventas anotadas a mano",
+    "card2Text": "Un error de registro puede afectar la operación de tu tienda.",
+    "card3Title": "Datos repartidos",
+    "card3Text": "La información termina separada entre Excel, papeles y mensajes.",
+    "card4Title": "Productos sin movimiento",
+    "card4Text": "Algunos artículos permanecen en inventario sin que el negocio lo detecte a tiempo."
+  },
+
   "beneficios": {
-    "title": "Beneficios de usar PetStock",
-    "subtitle": "Todo lo que necesitas para llevar el control de tu tienda, sin complicarte.",
+    "tag": "BENEFICIOS",
+    "title": "Todo lo que tu tienda necesita para trabajar mejor.",
+    "subtitle": "Herramientas simples para mantener bajo control tu inventario, ventas, clientes y decisiones.",
     "b1_title": "Inventario bajo control",
-    "b1_desc": "Conoce tus existencias en todo momento.",
+    "b1_desc": "Conoce tus existencias y detecta productos con stock bajo.",
     "b2_title": "Alertas inteligentes",
-    "b2_desc": "Detecta productos con stock bajo a tiempo.",
+    "b2_desc": "Recibe alertas antes de que un producto importante se agote.",
     "b3_title": "Ventas más simples",
-    "b3_desc": "Registra tus ventas de manera rápida y sencilla.",
+    "b3_desc": "Registra operaciones y mantén actualizada la información de tu tienda.",
     "b4_title": "Decisiones con datos",
     "b4_desc": "Identifica productos de mayor y menor movimiento.",
     "b5_title": "Clientes organizados",
@@ -27,25 +63,55 @@
     "b6_title": "Más tiempo para tu negocio",
     "b6_desc": "Reduce tareas manuales y mantén todo centralizado."
   },
+
   "comoFunciona": {
-    "title": "Así de simple es tomar el control de tu tienda",
-    "subtitle": "Simple, rápido y sin errores.",
-    "p1_title": "Regístrate",
-    "p1_desc": "Crea tu cuenta en minutos y configura los datos de tu tienda.",
-    "p2_title": "Carga tu catálogo",
-    "p2_desc": "Registra tus productos y define tu stock mínimo.",
-    "p3_title": "Vende y controla tu inventario",
-    "p3_desc": "Registra tus ventas. El stock se actualiza solo.",
-    "p4_title": "Recibe alertas a tiempo",
-    "p4_desc": "Te avisamos antes de que algo se agote.",
-    "p5_title": "Toma mejores decisiones",
-    "p5_desc": "Consulta tus reportes cuando los necesites."
+    "tag": "UN FLUJO SIMPLE",
+    "title": "Registra, controla y decide con información de tu tienda.",
+    "subtitle": "Una forma clara de llevar las tareas principales de tu negocio.",
+    "p1_title": "Registra tus productos",
+    "p1_desc": "Añade categorías, precio, stock mínimo y proveedor.",
+    "p1_alt": "Pantalla de inventario de PetStock",
+    "p2_title": "Registra ventas y compras",
+    "p2_desc": "Cada operación mantiene actualizado el inventario.",
+    "p2_alt": "Pantalla de proveedores y compras de PetStock",
+    "p3_title": "Revisa alertas y reportes",
+    "p3_desc": "Identifica faltantes y revisa el movimiento de tus productos.",
+    "p3_alt": "Dashboard de PetStock con información de ventas y stock"
   },
+
+  "segmentos": {
+    "tag": "PARA TU TIENDA",
+    "title": "Cada tienda tiene una forma distinta de trabajar.",
+    "subtitle": "Elige la experiencia inicial que mejor representa a tu negocio.",
+    "imagePlaceholder": "Imagen de tienda próximamente",
+    "frequent": {
+      "tag": "TIENDAS DE MASCOTAS",
+      "title": "Evita quedarte sin los productos que más te piden.",
+      "desc": "Controla stock disponible, ventas y reposición para atender al cliente sin perder oportunidades.",
+      "b1": "Control de stock de alta rotación",
+      "b2": "Alertas de reposición",
+      "b3": "Ventas rápidas",
+      "cta": "Quiero controlar mi stock"
+    },
+    "premium": {
+      "tag": "NEGOCIOS ESPECIALIZADOS",
+      "title": "Conoce qué productos se mueven y cuáles necesitan atención.",
+      "desc": "Revisa el comportamiento de tus productos y toma decisiones con información.",
+      "b1": "Catálogo detallado",
+      "b2": "Historial de clientes",
+      "b3": "Reportes para decidir",
+      "cta": "Quiero ordenar mi catálogo"
+    },
+    "note": "Al registrarte, PetStock puede adaptar la experiencia inicial al tipo de tienda que administras."
+  },
+
   "precios": {
-    "title": "Un plan simple, pensado para tu tienda",
+    "tag": "PRECIOS",
+    "title": "Un plan simple, pensado para tu tienda.",
     "subtitle": "Todo incluido, siempre.",
+    "plan": "PLAN PETSTOCK",
     "period": "/ mes",
-    "f1": "Gestión ilimitada de productos e inventario",
+    "f1": "Gestión de productos e inventario",
     "f2": "Registro de ventas y compras",
     "f3": "Alertas automáticas de stock mínimo",
     "f4": "Cierre y cuadre de caja diario",
@@ -54,25 +120,58 @@
     "cta": "Empieza gratis 14 días",
     "note": "Sin tarjeta de crédito · Cancela cuando quieras"
   },
+
   "vistasPrevias": {
+    "tag": "PETSTOCK EN ACCIÓN",
     "title": "Información clara para actuar en el momento.",
-    "desc": "Desde el Dashboard puedes revisar alertas, registrar ventas y consultar el estado de tu tienda sin saltar entre cuadernos.",
+    "desc": "Desde el Dashboard puedes revisar alertas, registrar ventas y consultar el estado de tu tienda.",
     "l1": "Acciones rápidas",
     "l2": "Alertas de stock",
-    "l3": "Registro de ventas"
+    "l3": "Registro de ventas",
+    "stockAlt": "Pantalla de stock de PetStock",
+    "providerAlt": "Pantalla de proveedores de PetStock",
+    "dashboardAlt": "Dashboard de PetStock"
   },
+
+  "videos": {
+    "tag": "PETSTOCK EN ACCIÓN",
+    "title": "Conoce el producto y al equipo.",
+    "subtitle": "Dos videos para entender cómo funciona PetStock y quiénes lo construyeron.",
+    "comingSoon": "Video próximamente",
+    "product": {
+      "label": "ABOUT THE PRODUCT",
+      "title": "Conoce PetStock",
+      "titleIframe": "Video del producto PetStock"
+    },
+    "team": {
+      "label": "ABOUT THE TEAM",
+      "title": "Conoce al equipo",
+      "titleIframe": "Video del equipo PetStock"
+    }
+  },
+
+  "cta": {
+    "tag": "EMPIEZA HOY",
+    "title": "Empieza a ordenar la información de tu tienda.",
+    "text": "Crea tu cuenta y registra los productos que necesitas controlar desde un solo lugar.",
+    "button": "Crear cuenta",
+    "loginText": "¿Ya tienes una cuenta?",
+    "loginLink": "Iniciar sesión"
+  },
+
   "faq": {
     "tag": "PREGUNTAS FRECUENTES",
     "title": "Respuestas antes de empezar.",
     "q1": "¿PetStock funciona desde el celular?",
-    "a1": "Sí, PetStock es una plataforma web. Puedes acceder a tu cuenta desde el navegador de tu celular, tablet o computadora de forma cómoda y sin necesidad de instalar nada extra.",
+    "a1": "Sí. PetStock es una plataforma web, por lo que puedes acceder a tu cuenta desde el celular, tablet o computadora.",
     "q2": "¿Puedo registrar productos con stock mínimo?",
-    "a2": "¡Por supuesto! Al registrar tus productos puedes definir un nivel de stock mínimo. El sistema te alertará a tiempo cuando las existencias bajen de ese límite para evitar que te quedes sin productos.",
+    "a2": "Sí. Al registrar productos puedes definir un nivel de stock mínimo. El sistema puede alertarte cuando las existencias bajen de ese nivel.",
     "q3": "¿Puedo revisar las compras de mis clientes?",
-    "a3": "Sí, PetStock guarda un historial completo de tus ventas. Podrás consultar la información de tus clientes y sus compras anteriores para mantener todo organizado y tomar decisiones con datos.",
+    "a3": "Sí. PetStock mantiene información de ventas para que puedas consultar los datos de tus clientes y sus compras anteriores.",
     "q4": "¿Necesito conocimientos técnicos para usar PetStock?",
-    "a4": "Para nada. Hemos diseñado la interfaz con colores claros y tipografías legibles para que administrar tu tienda sea muy intuitivo. Es la herramienta ideal para quienes buscan simplicidad en su día a día."
+    "a4": "No. PetStock está diseñado con una interfaz sencilla para facilitar la administración de tu tienda."
   },
+
   "footer": {
     "brand": "PetStock",
     "slogan": "Gestión simple para tiendas de mascotas.",
@@ -80,6 +179,20 @@
     "help": "Centro de ayuda",
     "privacy": "Política de privacidad",
     "email": "Correo",
-    "copyright": "© 2026 PetStock"
+    "copyright": "© 2026 PetStock",
+
+    "modal": {
+      "terms_title": "Términos y condiciones",
+      "terms_text_html": "<p>PetStock se proporciona como una plataforma web para la gestión de tiendas. Los usuarios son responsables de proporcionar información veraz y utilizar la plataforma de manera responsable.</p><p>Los usuarios deben respetar las leyes y regulaciones aplicables y no utilizar PetStock para procesar información o realizar actividades ilícitas o no autorizadas.</p><p>PetStock sigue principios profesionales basados en la honestidad, la privacidad, el uso responsable de la tecnología y la responsabilidad profesional.</p>",
+
+      "help_title": "Centro de ayuda",
+      "help_text_html": "<p>Si necesitas ayuda para utilizar PetStock, revisa los flujos disponibles del producto o comunícate con el equipo de soporte mediante el canal configurado por el proyecto.</p><p>Puedes solicitar asistencia relacionada con inventario, ventas, compras, reportes y otras funcionalidades.</p>",
+
+      "privacy_title": "Política de privacidad",
+      "privacy_text_html": "<p>PetStock trata la información de la tienda y de sus clientes como información privada del negocio.</p><p>La información registrada en la plataforma se utiliza para proporcionar y mejorar el servicio. PetStock no vende la información comercial de sus usuarios.</p><p>Los usuarios deben evitar introducir información sensible que no sea necesaria para utilizar el servicio.</p>",
+
+      "email_title": "Contacto",
+      "email_text_html": "<p>Para consultas comerciales, sugerencias o asistencia, comunícate con el equipo de PetStock mediante el correo de soporte configurado por el proyecto.</p><p><strong>Correo:</strong> soporte@petstock.com</p>"
+    }
   }
 }

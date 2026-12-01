@@ -1,68 +1,41 @@
-/* ==========================================================================
-   PETSTOCK — CSS GENERAL (compartido por TODAS las secciones)
-   Este archivo SOLO define: fuentes, colores, tipografía base, reset
-   y el contenedor. No agregues aquí estilos de una sección específica
-   (navbar, hero, tarjetas, etc.) — eso va en el CSS de cada persona.
-   ========================================================================== */
-/* --------------------------------------------------------------------------
-   1. FUENTES
-   -------------------------------------------------------------------------- */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap');
-
-
 :root {
-  /* Paleta de marca (tal cual la guía de estilos, para bordes, íconos,
-     fondos y elementos decorativos — NO usar directamente para texto) */
   --color-naranja: #ED6B15;
-  --color-naranja-oscuro: #C6560E; /* hover de fondos naranjas */
+  --color-naranja-oscuro: #C6560E;
+
+  --color-marron-oscuro: #2F2019;
   --color-marron: #825D38;
+
   --color-beige: #E5D0B1;
   --color-crema: #F8F5EF;
-  --color-marron-oscuro: #2F2019;
   --color-blanco: #FFFFFF;
 
-  /* Roles semánticos — USAR ESTOS para texto, no los de arriba */
-  --color-fondo: var(--color-crema);
-  --color-fondo-alterno: var(--color-beige);
-  --color-texto: var(--color-marron-oscuro);       /* texto principal, 14.4:1 sobre crema */
-
+  --color-fondo: #F8F5EF;
+  --color-texto: #2F2019;
   --color-texto-suave: #6E4E2E;
 
-  --color-primario: var(--color-naranja);
-  --color-primario-hover: var(--color-naranja-oscuro);
-  --color-borde: rgba(47, 32, 25, 0.12);
-  --color-texto-en-primario: var(--color-marron-oscuro);
+  --color-borde: rgba(47, 32, 25, 0.14);
 
-  /* Tipografía */
-  --fuente-titulos: 'Poppins', sans-serif;
-  --fuente-texto: 'Roboto', sans-serif;
+  --fuente-titulos: "Poppins", sans-serif;
+  --fuente-texto: "Roboto", sans-serif;
 
-  --fs-h1: clamp(2.2rem, 4vw, 3.4rem);
-  --fs-h2: clamp(1.7rem, 2.8vw, 2.4rem);
-  --fs-h3: clamp(1.25rem, 1.8vw, 1.6rem);
-  --fs-body: 1rem;
-  --fs-small: 0.875rem;
+  --ancho-maximo: 1180px;
 
-  /* Espaciado (escala de 8px, opcional pero recomendado usarla) */
-  --sp-1: 0.5rem;
-  --sp-2: 1rem;
-  --sp-3: 1.5rem;
-  --sp-4: 2rem;
-  --sp-5: 3rem;
-  --sp-6: 4.5rem;
-  --sp-7: 6rem;
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 32px;
+  --sp-5: 48px;
+  --sp-6: 72px;
+  --sp-7: 104px;
 
-  /* Layout */
-  --ancho-maximo: 1160px;
-  --radio-borde: 10px;
-  --radio-borde-chico: 6px;
-  --transicion: 0.2s ease;
+  --radio: 6px;
+
+  --espacio-seccion: 112px;
 }
 
-/* --------------------------------------------------------------------------
-   3. RESET MÍNIMO
-   -------------------------------------------------------------------------- */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -72,17 +45,35 @@ html {
 
 body {
   margin: 0;
-  background-color: var(--color-fondo);
+
+  background: var(--color-blanco);
+
   color: var(--color-texto);
+
   font-family: var(--fuente-texto);
-  font-size: var(--fs-body);
+
+  font-size: 16px;
+
   line-height: 1.6;
+
   -webkit-font-smoothing: antialiased;
 }
 
-img, svg, video {
-  max-width: 100%;
+body,
+button,
+a {
+  font-family: var(--fuente-texto);
+}
+
+img,
+svg,
+video {
   display: block;
+  max-width: 100%;
+}
+
+img {
+  object-fit: cover;
 }
 
 a {
@@ -90,228 +81,433 @@ a {
   text-decoration: none;
 }
 
-ul, ol {
-  list-style: none;
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+ul {
   margin: 0;
   padding: 0;
+  list-style: none;
 }
 
-button {
-  font-family: inherit;
-  cursor: pointer;
-  border: none;
-  background: none;
-}
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
 
-input, textarea, select {
-  font-family: inherit;
-  font-size: inherit;
-}
-
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-  outline: 2px solid var(--color-primario);
-  outline-offset: 2px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-}
-
-/* --------------------------------------------------------------------------
-   4. TIPOGRAFÍA BASE
-   -------------------------------------------------------------------------- */
-h1, h2, h3, h4 {
-  font-family: var(--fuente-titulos);
   color: var(--color-texto);
-  font-weight: 600;
-  line-height: 1.2;
-  margin: 0 0 var(--sp-2);
-}
 
-h1 { font-size: var(--fs-h1); font-weight: 700; }
-h2 { font-size: var(--fs-h2); }
-h3 { font-size: var(--fs-h3); }
+  font-family: var(--fuente-titulos);
+
+  font-weight: 700;
+
+  line-height: 1.05;
+}
 
 p {
-  margin: 0 0 var(--sp-2);
-  max-width: 65ch;
   color: var(--color-texto-suave);
 }
 
-/* --------------------------------------------------------------------------
-   5. CONTENEDOR (única clase de layout que todos comparten)
-   -------------------------------------------------------------------------- */
 .contenedor {
-  width: 100%;
-  max-width: var(--ancho-maximo);
+  width: min(
+    var(--ancho-maximo),
+    calc(100% - 48px)
+  );
+
   margin-inline: auto;
-  padding-inline: var(--sp-3);
 }
 
 .visually-hidden {
   position: absolute !important;
+
   width: 1px !important;
   height: 1px !important;
+
   padding: 0 !important;
   margin: -1px !important;
+
   overflow: hidden !important;
+
   clip: rect(0, 0, 0, 0) !important;
+
   white-space: nowrap !important;
+
   border: 0 !important;
 }
 
-/* ==========================================================================
-   ESTILOS DE LA BARRA DE NAVEGACIÓN (Navbar)
-   ========================================================================== */
-.navbar {
+.skip-link {
   position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  display: flex;
+
+  left: 16px;
+  top: 16px;
+
+  z-index: 99999;
+
+  padding: 10px 16px;
+
+  background: var(--color-marron-oscuro);
+
+  color: white;
+
+  transform: translateY(-150%);
+
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-naranja);
+
+  outline-offset: 4px;
+}
+
+.section-tag {
+  display: block;
+
+  margin-bottom: 16px;
+
+  color: var(--color-marron);
+
+  font-family: var(--fuente-titulos);
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.8px;
+
+  text-transform: uppercase;
+}
+
+.section-tag--light {
+  color: var(--color-beige);
+}
+
+.section-heading {
+  max-width: 720px;
+
+  margin-bottom: 56px;
+}
+
+.section-heading h2 {
+  font-size: clamp(
+    38px,
+    5vw,
+    58px
+  );
+
+  letter-spacing: -2px;
+}
+
+.section-heading p {
+  max-width: 650px;
+
+  margin-top: 20px;
+
+  font-size: 15px;
+
+  line-height: 1.7;
+}
+
+.section-heading--center {
+  margin-inline: auto;
+
+  text-align: center;
+}
+
+.section-heading--center p {
+  margin-inline: auto;
+}
+
+.btn-primary,
+.btn-dark {
+  display: inline-flex;
+
   align-items: center;
-  justify-content: space-between;
-  padding: 20px 40px;
-  background: rgba(47, 32, 25, 0.95);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+  justify-content: center;
+
+  min-height: 44px;
+
+  padding: 0 20px;
+
+  border-radius: 4px;
+
+  font-family: var(--fuente-texto);
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--color-naranja);
+
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--color-naranja-oscuro);
+
+  transform: translateY(-2px);
+}
+
+.btn-dark {
+  background: var(--color-marron-oscuro);
+
+  color: white;
+}
+
+.btn-dark:hover {
+  background: #17100d;
+
+  transform: translateY(-2px);
+}
+
+.text-link {
+  font-size: 12px;
+
+  font-weight: 700;
+
+  color: var(--color-texto);
+
+  transition: color 0.2s ease;
+}
+
+.text-link:hover {
+  color: var(--color-naranja);
+}
+
+
+/* NAVBAR */
+
+.navbar {
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1000;
+
+  min-height: 66px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 28px;
+
+  padding: 0 32px;
+
+  background: rgba(248, 245, 239, 0.96);
+
+  border-bottom: 1px solid rgba(47, 32, 25, 0.1);
+
+  backdrop-filter: blur(12px);
+}
+
+.nav-logo {
+  flex-shrink: 0;
 }
 
 .nav-logo span {
-  font-family: 'Poppins', sans-serif;
+  color: var(--color-marron-oscuro);
+
+  font-family: var(--fuente-titulos);
+
+  font-size: 17px;
+
   font-weight: 700;
-  font-size: 16px;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: #fff;
 }
 
 .nav-collapse {
+  flex: 1;
+
   display: flex;
-  gap: 30px;
-  background: transparent !important;
-  box-shadow: none !important;
+
+  justify-content: center;
 }
 
 .nav-collapse ul {
-  list-style: none;
   display: flex;
-  gap: 28px;
-  margin: 0;
-  padding: 0;
-  background: transparent !important;
+
+  align-items: center;
+
+  gap: 30px;
 }
 
 .nav-collapse a {
-  color: rgba(255, 255, 255, 0.8);
-  text-decoration: none;
-  font-size: 13px;
-  background: transparent !important;
+  color: #6f6259;
+
+  font-size: 11px;
+
+  font-weight: 500;
+
+  transition: color 0.2s ease;
 }
 
 .nav-collapse a:hover {
-  color: #fff;
+  color: var(--color-naranja);
 }
 
 .nav-actions {
   display: flex;
+
   align-items: center;
-  gap: 14px;
+
+  gap: 12px;
 }
 
 .lang-toggle {
   display: inline-flex;
+
   align-items: center;
-  gap: 6px;
-  padding: 8px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  border-radius: 999px;
-  background: transparent;
-  cursor: pointer;
-  color: #fff;
+
+  gap: 5px;
+
+  min-height: 34px;
+
+  padding: 0 6px;
+
+  color: var(--color-texto);
+
+  font-size: 10px;
+
+  font-weight: 700;
 }
 
-.lang-code {
-  font-size: 12px;
-  font-weight: 600;
+.lang-toggle:hover {
+  color: var(--color-naranja);
 }
 
 .lang-flag-pill {
-  font-size: 13px;
-}
-
-.btn-join {
-  padding: 10px 18px;
-  border-radius: 999px;
-  background: #ED6B15;
-  color: #fff;
   font-size: 12px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background-color 0.2s ease;
-}
-
-.btn-join:hover {
-  background: #C6560E;
 }
 
 .btn-login {
-  padding: 10px 18px;
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  border-radius: 999px;
-  background: transparent;
-  color: #fff;
-  font-size: 12px;
+  color: var(--color-texto);
+
+  font-size: 10px;
+
   font-weight: 600;
-  text-decoration: none;
-  transition: background-color 0.2s ease;
 }
 
 .btn-login:hover {
-  background: rgba(255, 255, 255, 0.15);
+  color: var(--color-naranja);
 }
 
-/* ==========================================================================
-   ESTILOS DE LA SECCIÓN HERO
-   ========================================================================== */
-.hero-section {
-  padding: 140px 2rem 80px 2rem;
-  text-align: center;
-  background-color: var(--color-fondo-alterno);
+.btn-join {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 34px;
+
+  padding: 0 16px;
+
+  background: var(--color-naranja);
+
+  color: white;
+
+  border-radius: 4px;
+
+  font-size: 10px;
+
+  font-weight: 700;
 }
 
-.hero-section h2 {
-  font-size: var(--fs-h1);
-  color: var(--color-texto);
-  margin-bottom: 1rem;
+.btn-join:hover {
+  background: var(--color-naranja-oscuro);
 }
 
-.hero-section p {
-  font-size: 1.2rem;
-  color: var(--color-texto-suave);
-  max-width: 600px;
-  margin: 0 auto 2rem;
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .nav-collapse ul {
+    gap: 15px;
+  }
+
+  .navbar {
+    padding-inline: 20px;
+  }
+
+  .contenedor {
+    width: min(
+      var(--ancho-maximo),
+      calc(100% - 36px)
+    );
+  }
 }
 
-.btn-hero-cta {
-  display: inline-block;
-  background-color: var(--color-primario);
-  color: var(--color-blanco);
-  padding: 14px 28px;
-  border-radius: var(--radio-borde-chico);
-  font-weight: 600;
-  text-decoration: none;
-  transition: background-color 0.2s ease;
+@media (max-width: 760px) {
+
+  .nav-collapse {
+    display: none;
+  }
+
+  .navbar {
+    min-height: 60px;
+  }
+
+  .btn-login {
+    display: none;
+  }
+
+  .section-heading h2 {
+    font-size: 40px;
+
+    letter-spacing: -1.5px;
+  }
 }
 
-.btn-hero-cta:hover {
-  background-color: var(--color-primario-hover);
+@media (max-width: 480px) {
+
+  .contenedor {
+    width: min(
+      var(--ancho-maximo),
+      calc(100% - 28px)
+    );
+  }
+
+  .navbar {
+    padding-inline: 14px;
+
+    gap: 12px;
+  }
+
+  .btn-join {
+    padding-inline: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+
+    animation-iteration-count: 1 !important;
+
+    transition-duration: 0.01ms !important;
+  }
 }

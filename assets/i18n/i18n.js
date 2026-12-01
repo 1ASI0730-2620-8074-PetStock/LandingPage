@@ -1,96 +1,428 @@
-/**
- * i18n.js — PetStock landing page internationalization module
- * Nexora · UPC 2026
- *
- * Loads EN/ES translations from JSON files and applies them
- * to all elements with a data-i18n attribute.
- */
-
-let currentLang = 'en';
+let currentLang = "en";
 let translations = {};
 
-/**
- * Flattens a nested object into dot-notation keys.
- * e.g. { nav: { beneficios: "Benefits" } } → { "nav.beneficios": "Benefits" }
- */
-function flattenTranslations(obj, prefix = '') {
-  return Object.keys(obj).reduce((acc, key) => {
-    const fullKey = prefix ? `${prefix}.${key}` : key;
-    if (typeof obj[key] === 'object' && obj[key] !== null) {
-      Object.assign(acc, flattenTranslations(obj[key], fullKey));
+
+function flattenTranslations(object, prefix = "") {
+
+  return Object.keys(object).reduce((result, key) => {
+
+    const fullKey =
+      prefix
+        ? `${prefix}.${key}`
+        : key;
+
+    if (
+      typeof object[key] === "object" &&
+      object[key] !== null
+    ) {
+
+      Object.assign(
+        result,
+        flattenTranslations(
+          object[key],
+          fullKey
+        )
+      );
+
     } else {
-      acc[fullKey] = obj[key];
+
+      result[fullKey] =
+        object[key];
+
     }
-    return acc;
+
+    return result;
+
   }, {});
 }
 
-/**
- * Loads a JSON translation file for the given language code.
- * @param {string} lang - 'en' or 'es'
- * @returns {Promise<object>} flattened translations object
- */
+
 async function loadTranslations(lang) {
-  const response = await fetch(`assets/i18n/${lang}.json`);
-  const data = await response.json();
+
+  const response =
+    await fetch(
+      `assets/i18n/${lang}.json`
+    );
+
+  if (!response.ok) {
+    throw new Error(
+      `Could not load ${lang}.json`
+    );
+  }
+
+  const data =
+    await response.json();
+
   return flattenTranslations(data);
 }
 
-/**
- * Applies the loaded translations to all [data-i18n] elements in the DOM.
- */
+
 function applyTranslations() {
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.getAttribute('data-i18n');
-    if (translations[key] !== undefined) {
-      if (key.endsWith('_html')) {
-        el.innerHTML = translations[key];
-      } else {
-        el.textContent = translations[key];
+
+  document
+    .querySelectorAll("[data-i18n]")
+    .forEach(element => {
+
+      const key =
+        element.getAttribute(
+          "data-i18n"
+        );
+
+      if (
+        translations[key] !== undefined
+      ) {
+
+        if (
+          key.endsWith("_html")
+        ) {
+
+          element.innerHTML =
+            translations[key];
+
+        } else {
+
+          element.textContent =
+            translations[key];
+
+        }
+
       }
+
+    });
+
+
+  document
+    .querySelectorAll("[data-i18n-alt]")
+    .forEach(element => {
+
+      const key =
+        element.getAttribute(
+          "data-i18n-alt"
+        );
+
+      if (
+        translations[key] !== undefined
+      ) {
+
+        element.setAttribute(
+          "alt",
+          translations[key]
+        );
+
+      }
+
+    });
+
+
+  document
+    .querySelectorAll("[data-i18n-title]")
+    .forEach(element => {
+
+      const key =
+        element.getAttribute(
+          "data-i18n-title"
+        );
+
+      if (
+        translations[key] !== undefined
+      ) {
+
+        element.setAttribute(
+          "title",
+          translations[key]
+        );
+
+      }
+
+    });
+
+
+  document.documentElement.lang =
+    currentLang;
+
+
+  updateVideoTitles();
+
+  updateFooterModalCache();
+
+}
+
+
+function updateVideoTitles() {
+
+  const productTitle =
+    translations[
+      "videos.product.titleIframe"
+    ];
+
+  const teamTitle =
+    translations[
+      "videos.team.titleIframe"
+    ];
+
+
+  const productVideo =
+    document.getElementById(
+      "product-video"
+    );
+
+  const teamVideo =
+    document.getElementById(
+      "team-video"
+    );
+
+
+  if (productVideo && productTitle) {
+    productVideo.title =
+      productTitle;
+  }
+
+  if (teamVideo && teamTitle) {
+    teamVideo.title =
+      teamTitle;
+  }
+
+}
+
+
+function updateFooterModalCache() {
+
+  const modalKeys = [
+    "terms",
+    "help",
+    "privacy",
+    "email"
+  ];
+
+
+  modalKeys.forEach(type => {
+
+    const title =
+      translations[
+        `footer.modal.${type}_title`
+      ];
+
+    const content =
+      translations[
+        `footer.modal.${type}_text_html`
+      ];
+
+
+    if (!title || !content) {
+      return;
     }
+
+
+    const titleElement =
+      document.querySelector(
+        `[data-i18n="footer.modal.${type}_title"]`
+      );
+
+    const contentElement =
+      document.querySelector(
+        `[data-i18n="footer.modal.${type}_text_html"]`
+      );
+
+
+    if (!titleElement) {
+
+      const hiddenTitle =
+        document.createElement(
+          "span"
+        );
+
+      hiddenTitle
+        .setAttribute(
+          "data-i18n",
+          `footer.modal.${type}_title`
+        );
+
+      hiddenTitle.className =
+        "visually-hidden";
+
+      hiddenTitle.textContent =
+        title;
+
+      document.body.appendChild(
+        hiddenTitle
+      );
+
+    }
+
+
+    if (!contentElement) {
+
+      const hiddenContent =
+        document.createElement(
+          "div"
+        );
+
+      hiddenContent
+        .setAttribute(
+          "data-i18n",
+          `footer.modal.${type}_text_html`
+        );
+
+      hiddenContent.className =
+        "visually-hidden";
+
+      hiddenContent.innerHTML =
+        content;
+
+      document.body.appendChild(
+        hiddenContent
+      );
+
+    }
+
   });
+
 }
 
-/**
- * Toggles the language between EN and ES, updates the navbar button,
- * and announces the change to screen readers.
- */
+
 async function toggleLanguage() {
-  currentLang = currentLang === 'en' ? 'es' : 'en';
-  translations = await loadTranslations(currentLang);
-  applyTranslations();
 
-  // update navbar toggle button labels
-  const langCode = document.getElementById('lang-code');
-  const langFlag = document.getElementById('lang-flag');
-  const langBtn  = document.getElementById('lang-toggle-btn');
+  currentLang =
+    currentLang === "en"
+      ? "es"
+      : "en";
 
-  if (currentLang === 'es') {
-    if (langCode) langCode.textContent = 'EN';
-    if (langFlag) langFlag.textContent = '🇺🇸';
-    if (langBtn)  langBtn.setAttribute('aria-label', 'Switch to English');
+
+  try {
+
+    translations =
+      await loadTranslations(
+        currentLang
+      );
+
+    applyTranslations();
+
+    updateLanguageButton();
+
+    announceLanguageChange();
+
+  } catch (error) {
+
+    console.error(
+      "Language change failed:",
+      error
+    );
+
+  }
+
+}
+
+
+function updateLanguageButton() {
+
+  const langCode =
+    document.getElementById(
+      "lang-code"
+    );
+
+  const langFlag =
+    document.getElementById(
+      "lang-flag"
+    );
+
+  const langButton =
+    document.getElementById(
+      "lang-toggle-btn"
+    );
+
+
+  if (
+    currentLang === "es"
+  ) {
+
+    if (langCode) {
+      langCode.textContent =
+        "EN";
+    }
+
+    if (langFlag) {
+      langFlag.textContent =
+        "🇺🇸";
+    }
+
+    if (langButton) {
+      langButton.setAttribute(
+        "aria-label",
+        "Switch to English"
+      );
+    }
+
   } else {
-    if (langCode) langCode.textContent = 'ES';
-    if (langFlag) langFlag.textContent = '🇵🇪';
-    if (langBtn)  langBtn.setAttribute('aria-label', 'Switch to Spanish');
+
+    if (langCode) {
+      langCode.textContent =
+        "ES";
+    }
+
+    if (langFlag) {
+      langFlag.textContent =
+        "🇵🇪";
+    }
+
+    if (langButton) {
+      langButton.setAttribute(
+        "aria-label",
+        "Cambiar a español"
+      );
+    }
+
   }
 
-  // announce language change to screen readers
-  const announcer = document.getElementById('lang-announcer');
-  if (announcer) {
-    announcer.textContent = currentLang === 'es'
-      ? 'Idioma cambiado a español'
-      : 'Language changed to English';
-  }
 }
 
-/**
- * Initializes i18n on page load — loads English by default.
- */
+
+function announceLanguageChange() {
+
+  const announcer =
+    document.getElementById(
+      "lang-announcer"
+    );
+
+
+  if (!announcer) {
+    return;
+  }
+
+
+  announcer.textContent =
+    currentLang === "es"
+      ? "Idioma cambiado a español"
+      : "Language changed to English";
+
+}
+
+
 async function initI18n() {
-  translations = await loadTranslations(currentLang);
-  applyTranslations();
+
+  try {
+
+    translations =
+      await loadTranslations(
+        currentLang
+      );
+
+    applyTranslations();
+
+    updateLanguageButton();
+
+  } catch (error) {
+
+    console.error(
+      "Could not initialize i18n:",
+      error
+    );
+
+  }
+
 }
 
-document.addEventListener('DOMContentLoaded', initI18n);
+
+document.addEventListener(
+  "DOMContentLoaded",
+  initI18n
+);
