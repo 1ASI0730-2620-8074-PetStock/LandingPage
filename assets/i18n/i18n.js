@@ -1,6 +1,6 @@
 /**
- * i18n.js — TourMate internationalization module
- * NexumDevs · UPC 2026
+ * i18n.js — PetStock landing page internationalization module
+ * Nexora · UPC 2026
  *
  * Loads EN/ES translations from JSON files and applies them
  * to all elements with a data-i18n attribute.
@@ -11,7 +11,7 @@ let translations = {};
 
 /**
  * Flattens a nested object into dot-notation keys.
- * e.g. { nav: { tourists: "Tourists" } } → { "nav.tourists": "Tourists" }
+ * e.g. { nav: { beneficios: "Benefits" } } → { "nav.beneficios": "Benefits" }
  */
 function flattenTranslations(obj, prefix = '') {
   return Object.keys(obj).reduce((acc, key) => {
