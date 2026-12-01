@@ -1,17 +1,33 @@
+/* =========================================================
+   SEGMENTOS
+========================================================= */
+
 #segmentos {
   padding-block: var(--espacio-seccion);
 
   background: var(--color-crema);
+
+  overflow: hidden;
 }
+
+
+/* =========================================================
+   GRID
+========================================================= */
 
 .segments-grid {
   display: grid;
 
   grid-template-columns:
-    repeat(2, 1fr);
+    repeat(2, minmax(0, 1fr));
 
   gap: 18px;
 }
+
+
+/* =========================================================
+   CARD
+========================================================= */
 
 .segment-card {
   overflow: hidden;
@@ -20,7 +36,18 @@
 
   border-radius: 6px;
 
-  background: white;
+  background: #ffffff;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.segment-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 22px 55px rgba(47, 32, 25, 0.09);
 }
 
 .segment-card--primary {
@@ -31,12 +58,23 @@
   background: var(--color-beige);
 }
 
+
+/* =========================================================
+   IMAGE AREA
+========================================================= */
+
 .segment-card__image {
-  height: 230px;
+  position: relative;
 
-  padding: 24px;
+  width: 100%;
 
-  background: #FFFFFF;
+  height: 270px;
+
+  padding: 20px;
+
+  background: #ffffff;
+
+  overflow: hidden;
 
   display: flex;
 
@@ -46,12 +84,23 @@
 }
 
 .segment-card--secondary .segment-card__image {
-  background: rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.42);
 }
 
-.image-placeholder {
-  width: 100%;
-  height: 100%;
+
+/*
+  Este bloque queda listo para las imágenes finales.
+
+  Mientras no existan los archivos, mantenemos un
+  fondo visual neutro para que la sección no se rompa.
+*/
+
+.segment-card__image::before {
+  content: "PETSTOCK";
+
+  position: absolute;
+
+  inset: 20px;
 
   display: flex;
 
@@ -59,17 +108,55 @@
 
   justify-content: center;
 
-  border: 1px dashed rgba(47, 32, 25, 0.25);
+  border:
+    1px dashed rgba(47, 32, 25, 0.18);
 
-  color: #8a796c;
+  color: #9b8c80;
 
-  font-size: 11px;
+  font-family: var(--fuente-titulos);
 
-  text-align: center;
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
 }
 
+
+/* =========================================================
+   IMAGEN REAL
+========================================================= */
+
+.segment-image {
+  position: relative;
+
+  z-index: 1;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  border-radius: 4px;
+
+  border: 1px solid rgba(47, 32, 25, 0.10);
+
+  box-shadow:
+    0 12px 30px rgba(47, 32, 25, 0.10);
+
+  background: var(--color-crema);
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
 .segment-card__content {
-  padding: 30px;
+  padding: 32px;
 }
 
 .segment-card__tag {
@@ -84,6 +171,8 @@
   font-weight: 700;
 
   letter-spacing: 1.5px;
+
+  text-transform: uppercase;
 }
 
 .segment-card h3 {
@@ -91,33 +180,52 @@
 
   margin-bottom: 12px;
 
+  color: var(--color-marron-oscuro);
+
+  font-family: var(--fuente-titulos);
+
   font-size: 24px;
 
   line-height: 1.08;
+
+  letter-spacing: -0.6px;
 }
 
 .segment-card p {
+  max-width: 470px;
+
+  margin-bottom: 0;
+
+  color: var(--color-texto);
+
   font-size: 13px;
 
-  line-height: 1.65;
+  line-height: 1.7;
 }
+
+
+/* =========================================================
+   LIST
+========================================================= */
 
 .segment-card ul {
   display: grid;
 
-  gap: 7px;
+  gap: 8px;
 
-  margin: 22px 0 25px;
+  margin: 22px 0 27px;
 }
 
 .segment-card li {
   position: relative;
 
-  padding-left: 16px;
+  padding-left: 17px;
 
   color: var(--color-texto);
 
   font-size: 11px;
+
+  line-height: 1.5;
 }
 
 .segment-card li::before {
@@ -132,29 +240,97 @@
   font-weight: 700;
 }
 
-.segments-note {
-  margin: 22px auto 0;
 
+/* =========================================================
+   NOTE
+========================================================= */
+
+.segments-note {
   max-width: 650px;
+
+  margin: 24px auto 0;
 
   text-align: center;
 
   color: #7e7066;
 
   font-size: 11px;
+
+  line-height: 1.7;
 }
 
-@media (max-width: 760px) {
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
 
   .segments-grid {
     grid-template-columns: 1fr;
   }
 
   .segment-card__image {
-    height: 200px;
+    height: 280px;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  #segmentos {
+    padding-block: 82px;
+  }
+
+  .segments-grid {
+    gap: 16px;
+  }
+
+  .segment-card__image {
+    height: 220px;
+
+    padding: 16px;
+  }
+
+  .segment-card__image::before {
+    inset: 16px;
+  }
+
+  .segment-card__content {
+    padding: 25px 22px 28px;
   }
 
   .segment-card h3 {
-    font-size: 22px;
+    font-size: 21px;
+
+    letter-spacing: -0.4px;
   }
+
+  .segment-card p {
+    font-size: 13px;
+  }
+
+  .segment-card li {
+    font-size: 11px;
+  }
+
+  .segment-card .btn-primary,
+  .segment-card .btn-dark {
+    width: 100%;
+  }
+
+}
+
+
+@media (max-width: 400px) {
+
+  .segment-card__image {
+    height: 195px;
+  }
+
+  .segment-card__content {
+    padding-inline: 18px;
+  }
+
 }

@@ -63,6 +63,7 @@
   <link rel="stylesheet" href="styles/segmentos.css">
   <link rel="stylesheet" href="styles/vistas-previas.css">
   <link rel="stylesheet" href="styles/videos.css">
+  <link rel="stylesheet" href="styles/final-cta.css">
   <link rel="stylesheet" href="styles/faq.css">
   <link rel="stylesheet" href="styles/footer.css">
 </head>
@@ -92,6 +93,7 @@
 <nav
   class="navbar"
   aria-label="Main navigation"
+  data-i18n-aria-label="accessibility.mainNavigation"
 >
 
   <a
@@ -876,7 +878,7 @@
         class="section-tag"
         data-i18n="segmentos.tag"
       >
-        FOR YOUR STORE
+        PARA TU TIENDA
       </span>
 
       <h2 data-i18n="segmentos.title">
@@ -892,16 +894,30 @@
 
     <div class="segments-grid">
 
+      <!-- ==========================================
+           SEGMENTO 1
+      =========================================== -->
+
       <article class="segment-card segment-card--primary">
 
         <div class="segment-card__image">
-          <div
-            class="image-placeholder"
-            data-i18n="segmentos.imagePlaceholder"
+
+          <!--
+            MAÑANA SOLO CAMBIA EL src:
+
+            assets/images/petshop-store.webp
+          -->
+
+          <img
+            src="assets/images/petshop-store.webp"
+            alt=""
+            data-i18n-alt="segmentos.frequent.imageAlt"
+            class="segment-image"
+            loading="lazy"
           >
-            Store image coming soon
-          </div>
+
         </div>
+
 
         <div class="segment-card__content">
 
@@ -909,18 +925,22 @@
             class="segment-card__tag"
             data-i18n="segmentos.frequent.tag"
           >
-            PET SHOPS
+            TIENDAS DE MASCOTAS
           </span>
+
 
           <h3 data-i18n="segmentos.frequent.title">
             Evita quedarte sin los productos que más te piden.
           </h3>
 
+
           <p data-i18n="segmentos.frequent.desc">
             Controla stock disponible, ventas y reposición para atender al cliente sin perder oportunidades.
           </p>
 
+
           <ul>
+
             <li data-i18n="segmentos.frequent.b1">
               Control de stock de alta rotación
             </li>
@@ -932,7 +952,9 @@
             <li data-i18n="segmentos.frequent.b3">
               Ventas rápidas
             </li>
+
           </ul>
+
 
           <a
             href="https://petstock-frontend.onrender.com/register?segment=frequent"
@@ -949,16 +971,30 @@
       </article>
 
 
+      <!-- ==========================================
+           SEGMENTO 2
+      =========================================== -->
+
       <article class="segment-card segment-card--secondary">
 
         <div class="segment-card__image">
-          <div
-            class="image-placeholder"
-            data-i18n="segmentos.imagePlaceholder"
+
+          <!--
+            MAÑANA SOLO CAMBIA EL src:
+
+            assets/images/specialized-store.webp
+          -->
+
+          <img
+            src="assets/images/specialized-store.webp"
+            alt=""
+            data-i18n-alt="segmentos.premium.imageAlt"
+            class="segment-image"
+            loading="lazy"
           >
-            Store image coming soon
-          </div>
+
         </div>
+
 
         <div class="segment-card__content">
 
@@ -966,18 +1002,22 @@
             class="segment-card__tag"
             data-i18n="segmentos.premium.tag"
           >
-            SPECIALIZED STORES
+            NEGOCIOS ESPECIALIZADOS
           </span>
+
 
           <h3 data-i18n="segmentos.premium.title">
             Conoce qué productos se mueven y cuáles necesitan atención.
           </h3>
 
+
           <p data-i18n="segmentos.premium.desc">
             Revisa el comportamiento de tus productos y toma decisiones con información.
           </p>
 
+
           <ul>
+
             <li data-i18n="segmentos.premium.b1">
               Catálogo detallado
             </li>
@@ -989,7 +1029,9 @@
             <li data-i18n="segmentos.premium.b3">
               Reportes para decidir
             </li>
+
           </ul>
+
 
           <a
             href="https://petstock-frontend.onrender.com/register?segment=premium"
@@ -1144,13 +1186,13 @@
   </ul>
 
 
-  <a
-    href="#segmentos"
-    class="btn-primary pricing-card__cta"
-    data-i18n="precios.cta"
-  >
-    Start free for 14 days
-  </a>
+    <a
+      href="#segmentos"
+      class="btn-primary pricing-card__cta"
+      data-i18n="precios.cta"
+    >
+      Empieza gratis 14 días
+    </a>
 
 
   <p
@@ -1277,6 +1319,7 @@
 
     <div class="videos-grid">
 
+
       <article class="video-card">
 
         <div class="video-card__header">
@@ -1294,6 +1337,7 @@
 
         <div class="video-wrapper">
 
+
           <div
             id="product-video-placeholder"
             class="video-placeholder"
@@ -1303,9 +1347,12 @@
             </span>
           </div>
 
+
+
           <iframe
             id="product-video"
             title=""
+            data-i18n-title="videos.product.iframeTitle"
             loading="lazy"
             allowfullscreen
             hidden
@@ -1314,6 +1361,7 @@
         </div>
 
       </article>
+
 
 
       <article class="video-card">
@@ -1333,6 +1381,7 @@
 
         <div class="video-wrapper">
 
+    
           <div
             id="team-video-placeholder"
             class="video-placeholder"
@@ -1342,9 +1391,12 @@
             </span>
           </div>
 
+
+     
           <iframe
             id="team-video"
             title=""
+            data-i18n-title="videos.team.iframeTitle"
             loading="lazy"
             allowfullscreen
             hidden
@@ -1418,6 +1470,10 @@
      FAQ
 ========================================================= -->
 
+<!-- =========================================================
+     FAQ
+========================================================= -->
+
 <section
   id="faq"
   class="faq-section"
@@ -1442,15 +1498,19 @@
 
     <div class="faq__lista">
 
+      <!-- FAQ 1 -->
+
       <div class="faq__item">
 
         <button
           class="faq__pregunta-header"
           type="button"
           aria-expanded="false"
+          aria-controls="faq-answer-1"
         >
 
           <span
+            id="faq-question-1"
             class="faq__pregunta"
             data-i18n="faq.q1"
           >
@@ -1467,7 +1527,13 @@
         </button>
 
 
-        <div class="faq__respuesta">
+        <div
+          id="faq-answer-1"
+          class="faq__respuesta"
+          role="region"
+          aria-labelledby="faq-question-1"
+          hidden
+        >
 
           <p data-i18n="faq.a1">
             Yes, PetStock is a web platform.
@@ -1478,15 +1544,19 @@
       </div>
 
 
+      <!-- FAQ 2 -->
+
       <div class="faq__item">
 
         <button
           class="faq__pregunta-header"
           type="button"
           aria-expanded="false"
+          aria-controls="faq-answer-2"
         >
 
           <span
+            id="faq-question-2"
             class="faq__pregunta"
             data-i18n="faq.q2"
           >
@@ -1503,7 +1573,13 @@
         </button>
 
 
-        <div class="faq__respuesta">
+        <div
+          id="faq-answer-2"
+          class="faq__respuesta"
+          role="region"
+          aria-labelledby="faq-question-2"
+          hidden
+        >
 
           <p data-i18n="faq.a2">
             You can define minimum stock levels.
@@ -1514,15 +1590,19 @@
       </div>
 
 
+      <!-- FAQ 3 -->
+
       <div class="faq__item">
 
         <button
           class="faq__pregunta-header"
           type="button"
           aria-expanded="false"
+          aria-controls="faq-answer-3"
         >
 
           <span
+            id="faq-question-3"
             class="faq__pregunta"
             data-i18n="faq.q3"
           >
@@ -1539,7 +1619,13 @@
         </button>
 
 
-        <div class="faq__respuesta">
+        <div
+          id="faq-answer-3"
+          class="faq__respuesta"
+          role="region"
+          aria-labelledby="faq-question-3"
+          hidden
+        >
 
           <p data-i18n="faq.a3">
             Yes, PetStock keeps a sales history.
@@ -1550,15 +1636,19 @@
       </div>
 
 
+      <!-- FAQ 4 -->
+
       <div class="faq__item">
 
         <button
           class="faq__pregunta-header"
           type="button"
           aria-expanded="false"
+          aria-controls="faq-answer-4"
         >
 
           <span
+            id="faq-question-4"
             class="faq__pregunta"
             data-i18n="faq.q4"
           >
@@ -1575,7 +1665,13 @@
         </button>
 
 
-        <div class="faq__respuesta">
+        <div
+          id="faq-answer-4"
+          class="faq__respuesta"
+          role="region"
+          aria-labelledby="faq-question-4"
+          hidden
+        >
 
           <p data-i18n="faq.a4">
             No. PetStock is designed to be simple.
@@ -1698,6 +1794,7 @@
   role="dialog"
   aria-modal="true"
   aria-labelledby="footerModalTitulo"
+  aria-describedby="footerModalTexto"
   aria-hidden="true"
 >
 
@@ -1709,6 +1806,7 @@
       type="button"
       onclick="closeFooterModal()"
       aria-label="Close"
+      data-i18n-aria-label="footer.modal.close"
     >
       &times;
     </button>
@@ -1726,7 +1824,7 @@
 
 const VIDEO_URLS = {
   product: "",
-  team: ""
+  team: "https://www.youtube.com/embed/_8SUuAcAFlk"
 };
 
 
@@ -1748,42 +1846,92 @@ function setupFaq() {
   const questions =
     document.querySelectorAll(".faq__pregunta-header");
 
+
   questions.forEach(question => {
 
     question.addEventListener("click", () => {
 
-      const item = question.closest(".faq__item");
+      const item =
+        question.closest(".faq__item");
+
+      const answerId =
+        question.getAttribute("aria-controls");
+
+      const answer =
+        document.getElementById(answerId);
 
       const isOpen =
-        item.classList.contains("activo");
+        question.getAttribute("aria-expanded") === "true";
+
+
+      /*
+       * Close all FAQ items
+       */
 
       document
         .querySelectorAll(".faq__item")
         .forEach(otherItem => {
 
-          otherItem.classList.remove("activo");
-
           const otherButton =
-            otherItem.querySelector(".faq__pregunta-header");
+            otherItem.querySelector(
+              ".faq__pregunta-header"
+            );
+
+          const otherAnswer =
+            otherButton
+              ? document.getElementById(
+                  otherButton.getAttribute(
+                    "aria-controls"
+                  )
+                )
+              : null;
+
+
+          otherItem.classList.remove(
+            "activo"
+          );
+
 
           if (otherButton) {
+
             otherButton.setAttribute(
               "aria-expanded",
               "false"
             );
+
+          }
+
+
+          if (otherAnswer) {
+
+            otherAnswer.hidden = true;
+
           }
 
         });
 
 
+      /*
+       * Open selected FAQ
+       */
+
       if (!isOpen) {
 
-        item.classList.add("activo");
+        item.classList.add(
+          "activo"
+        );
 
         question.setAttribute(
           "aria-expanded",
           "true"
         );
+
+
+        if (answer) {
+
+          answer.hidden = false;
+
+        }
 
       }
 
@@ -1799,43 +1947,41 @@ function setupFaq() {
 ========================================================= */
 
 function setupVideos() {
+  const productVideo = document.getElementById("product-video");
+  const teamVideo = document.getElementById("team-video");
 
-  const productVideo =
-    document.getElementById("product-video");
+  const productPlaceholder =
+    document.getElementById("product-video-placeholder");
 
-  const teamVideo =
-    document.getElementById("team-video");
+  const teamPlaceholder =
+    document.getElementById("team-video-placeholder");
 
 
+  // PRODUCT
   if (VIDEO_URLS.product) {
 
-    productVideo.src =
-      VIDEO_URLS.product;
-
+    productVideo.src = VIDEO_URLS.product;
     productVideo.hidden = false;
 
-    document
-      .getElementById("product-video-placeholder")
-      .hidden = true;
+    if (productPlaceholder) {
+      productPlaceholder.hidden = true;
+    }
 
   }
 
 
+  // TEAM
   if (VIDEO_URLS.team) {
 
-    teamVideo.src =
-      VIDEO_URLS.team;
-
+    teamVideo.src = VIDEO_URLS.team;
     teamVideo.hidden = false;
 
-    document
-      .getElementById("team-video-placeholder")
-      .hidden = true;
+    if (teamPlaceholder) {
+      teamPlaceholder.hidden = true;
+    }
 
   }
-
 }
-
 
 /* =========================================================
    PRICING
@@ -1914,6 +2060,7 @@ function setupPricing() {
 ========================================================= */
 
 let lastFooterTrigger = null;
+let footerModalKeydownHandler = null;
 
 
 function openFooterModal(type) {
@@ -1939,7 +2086,13 @@ function openFooterModal(type) {
     );
 
 
-  if (!titleElement || !contentElement) {
+  if (
+    !modal ||
+    !title ||
+    !content ||
+    !titleElement ||
+    !contentElement
+  ) {
     return;
   }
 
@@ -1968,9 +2121,85 @@ function openFooterModal(type) {
     "hidden";
 
 
-  document
-    .getElementById("footerModalClose")
-    .focus();
+  const closeButton =
+    document.getElementById(
+      "footerModalClose"
+    );
+
+
+  if (closeButton) {
+    closeButton.focus();
+  }
+
+
+  /*
+   * Focus trap
+   */
+
+  footerModalKeydownHandler =
+    function(event) {
+
+      if (
+        event.key !== "Tab"
+      ) {
+        return;
+      }
+
+
+      const focusable =
+        modal.querySelectorAll(
+          `
+          a[href],
+          button:not([disabled]),
+          textarea:not([disabled]),
+          input:not([disabled]),
+          select:not([disabled]),
+          [tabindex]:not([tabindex="-1"])
+          `
+        );
+
+
+      if (!focusable.length) {
+        return;
+      }
+
+
+      const first =
+        focusable[0];
+
+      const last =
+        focusable[
+          focusable.length - 1
+        ];
+
+
+      if (
+        event.shiftKey &&
+        document.activeElement === first
+      ) {
+
+        event.preventDefault();
+
+        last.focus();
+
+      } else if (
+        !event.shiftKey &&
+        document.activeElement === last
+      ) {
+
+        event.preventDefault();
+
+        first.focus();
+
+      }
+
+    };
+
+
+  document.addEventListener(
+    "keydown",
+    footerModalKeydownHandler
+  );
 
 }
 
@@ -1978,7 +2207,14 @@ function openFooterModal(type) {
 function closeFooterModal() {
 
   const modal =
-    document.getElementById("footerModal");
+    document.getElementById(
+      "footerModal"
+    );
+
+
+  if (!modal) {
+    return;
+  }
 
 
   modal.classList.remove(
@@ -1994,12 +2230,31 @@ function closeFooterModal() {
     "";
 
 
-  if (lastFooterTrigger) {
+  
+  if (
+    footerModalKeydownHandler
+  ) {
+
+    document.removeEventListener(
+      "keydown",
+      footerModalKeydownHandler
+    );
+
+    footerModalKeydownHandler =
+      null;
+
+  }
+
+  if (
+    lastFooterTrigger &&
+    typeof lastFooterTrigger.focus === "function"
+  ) {
+
     lastFooterTrigger.focus();
+
   }
 
 }
-
 
 document
   .getElementById("footerModal")

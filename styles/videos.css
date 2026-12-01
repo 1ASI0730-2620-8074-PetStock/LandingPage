@@ -80,6 +80,10 @@
   text-align: center;
 }
 
+.video-placeholder[hidden] {
+  display: none !important;
+}
+
 @media (max-width: 760px) {
 
   .videos-grid {

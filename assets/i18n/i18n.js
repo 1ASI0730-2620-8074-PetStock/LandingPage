@@ -123,7 +123,7 @@ function applyTranslations() {
         element.getAttribute(
           "data-i18n-title"
         );
-
+    
       if (
         translations[key] !== undefined
       ) {
@@ -132,6 +132,9 @@ function applyTranslations() {
           "title",
           translations[key]
         );
+
+        
+        
 
       }
 
@@ -142,11 +145,35 @@ function applyTranslations() {
     currentLang;
 
 
+
+  document
+    .querySelectorAll("[data-i18n-aria-label]")
+    .forEach(element => {
+
+      const key =
+        element.getAttribute(
+          "data-i18n-aria-label"
+        );
+
+      if (
+        translations[key] !== undefined
+      ) {
+
+        element.setAttribute(
+          "aria-label",
+          translations[key]
+        );
+
+      }
+
+    });
   updateVideoTitles();
 
   updateFooterModalCache();
 
 }
+
+
 
 
 function updateVideoTitles() {

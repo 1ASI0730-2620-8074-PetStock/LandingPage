@@ -1,6 +1,7 @@
 {
   "accessibility": {
-    "skip": "Saltar al contenido"
+    "skip": "Saltar al contenido",
+    "mainNavigation": "Navegación principal"
   },
 
   "nav": {
@@ -107,7 +108,8 @@
       "b1": "Control de stock de alta rotación",
       "b2": "Alertas de reposición",
       "b3": "Ventas rápidas",
-      "cta": "Quiero controlar mi stock"
+      "cta": "Quiero controlar mi stock",
+      "imageAlt": "Fotografía de una tienda de mascotas organizada con productos para animales"
     },
     "premium": {
       "tag": "NEGOCIOS ESPECIALIZADOS",
@@ -116,6 +118,7 @@
       "b1": "Catálogo detallado",
       "b2": "Historial de clientes",
       "b3": "Reportes para decidir",
+      "imageAlt": "Fotografía de una tienda especializada en productos para mascotas",
       "cta": "Quiero ordenar mi catálogo"
     },
     "note": "Al registrarte, PetStock puede adaptar la experiencia inicial al tipo de tienda que administras."
@@ -160,11 +163,13 @@
     "product": {
       "label": "ABOUT THE PRODUCT",
       "title": "Conoce PetStock",
+      "iframeTitle": "Video del producto PetStock",
       "titleIframe": "Video del producto PetStock"
     },
     "team": {
       "label": "ABOUT THE TEAM",
       "title": "Conoce al equipo",
+      "iframeTitle": "Video del equipo PetStock",
       "titleIframe": "Video del equipo PetStock"
     }
   },
@@ -201,6 +206,7 @@
     "copyright": "© 2026 PetStock",
 
     "modal": {
+      "close": "Cerrar",
       "terms_title": "Términos y condiciones",
       "terms_text_html": "<p>PetStock se proporciona como una plataforma web para la gestión de tiendas. Los usuarios son responsables de proporcionar información veraz y utilizar la plataforma de manera responsable.</p><p>Los usuarios deben respetar las leyes y regulaciones aplicables y no utilizar PetStock para procesar información o realizar actividades ilícitas o no autorizadas.</p><p>PetStock sigue principios profesionales basados en la honestidad, la privacidad, el uso responsable de la tecnología y la responsabilidad profesional.</p>",
 
