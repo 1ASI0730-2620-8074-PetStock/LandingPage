@@ -11,7 +11,9 @@
     "videos": "Videos",
     "faq": "FAQ",
     "login": "Sign in",
+    "testimonios": "Testimonials",
     "join": "Join"
+
   },
 
   "hero": {
@@ -20,6 +22,21 @@
     "subtitle": "PetStock brings products, inventory, sales, suppliers and reports together so you can manage your store with more order every day.",
     "cta": "Start free",
     "secondary": "See how it works →"
+  },
+
+  "testimonios": {
+    "tag": "TESTIMONIALS",
+    "title": "What matters is how your store works every day.",
+    "subtitle": "A more organized experience for people who need to manage their business without complications.",
+    "t1_text": "Now I can check my stock before a product runs out.",
+    "t1_name": "Andrea",
+    "t1_role": "Pet shop owner",
+    "t2_text": "Having sales and products in one place makes daily operations much simpler.",
+    "t2_name": "Carlos",
+    "t2_role": "Store manager",
+    "t3_text": "Reports help me understand which products need attention.",
+    "t3_name": "Valeria",
+    "t3_role": "Store administrator"
   },
 
   "dashboard": {
@@ -118,7 +135,10 @@
     "f5": "Reports and PDF export",
     "f6": "Email support",
     "cta": "Start free for 14 days",
-    "note": "No credit card required · Cancel anytime"
+    "note": "No credit card required · Cancel anytime",
+    "monthly": "Monthly",
+    "yearly": "Annual",
+    "saving": "You save the equivalent of 2 months."
   },
 
   "vistasPrevias": {

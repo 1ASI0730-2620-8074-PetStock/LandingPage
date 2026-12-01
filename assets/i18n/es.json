@@ -11,6 +11,7 @@
     "videos": "Videos",
     "faq": "Preguntas frecuentes",
     "login": "Iniciar sesión",
+    "testimonios": "Testimonios",
     "join": "Unirse"
   },
 
@@ -32,6 +33,21 @@
     "alertTitle": "Alerta de stock",
     "alertText": "Revisa los productos con stock bajo."
   },
+
+  "testimonios": {
+    "tag": "TESTIMONIOS",
+    "title": "Lo que importa es cómo trabaja tu tienda cada día.",
+    "subtitle": "Una experiencia más ordenada para quienes necesitan controlar su negocio sin complicaciones.",
+    "t1_text": "Ahora puedo revisar mi stock antes de que un producto se termine.",
+    "t1_name": "Andrea",
+    "t1_role": "Dueña de pet shop",
+    "t2_text": "Tener las ventas y productos en un mismo lugar hace mucho más simple la operación.",
+    "t2_name": "Carlos",
+    "t2_role": "Administrador de tienda",
+    "t3_text": "Los reportes me ayudan a entender qué productos necesitan atención.",
+    "t3_name": "Valeria",
+    "t3_role": "Administradora de tienda"
+},
 
   "problem": {
     "tag": "EL PROBLEMA",
@@ -117,6 +133,9 @@
     "f4": "Cierre y cuadre de caja diario",
     "f5": "Reportes y exportación en PDF",
     "f6": "Soporte por correo electrónico",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "saving": "Ahorras el equivalente a 2 meses.",
     "cta": "Empieza gratis 14 días",
     "note": "Sin tarjeta de crédito · Cancela cuando quieras"
   },

@@ -143,6 +143,15 @@
 
       <li>
         <a
+          href="#testimonios"
+          data-i18n="nav.testimonios"
+        >
+         Testimonials
+        </a>
+      </li>
+
+      <li>
+        <a
           href="#videos"
           data-i18n="nav.videos"
         >
@@ -601,6 +610,140 @@
 
 </section>
 
+<!-- =========================================================
+     TESTIMONIALS
+========================================================= -->
+
+<section
+  id="testimonios"
+  class="testimonials-section"
+>
+
+  <div class="contenedor">
+
+    <div class="section-heading">
+
+      <span
+        class="section-tag"
+        data-i18n="testimonios.tag"
+      >
+        TESTIMONIOS
+      </span>
+
+      <h2 data-i18n="testimonios.title">
+        Lo que importa es cómo trabaja tu tienda cada día.
+      </h2>
+
+      <p data-i18n="testimonios.subtitle">
+        Una experiencia más ordenada para quienes necesitan controlar su negocio sin complicaciones.
+      </p>
+
+    </div>
+
+
+    <div class="testimonials-grid">
+
+      <article class="testimonial-card">
+
+        <span class="testimonial-card__number">
+          01
+        </span>
+
+        <div class="testimonial-card__quote">
+          “
+        </div>
+
+        <p
+          class="testimonial-card__text"
+          data-i18n="testimonios.t1_text"
+        >
+          Ahora puedo revisar mi stock antes de que un producto se termine.
+        </p>
+
+        <div class="testimonial-card__author">
+
+          <strong data-i18n="testimonios.t1_name">
+            Andrea
+          </strong>
+
+          <span data-i18n="testimonios.t1_role">
+            Dueña de pet shop
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <article class="testimonial-card">
+
+        <span class="testimonial-card__number">
+          02
+        </span>
+
+        <div class="testimonial-card__quote">
+          “
+        </div>
+
+        <p
+          class="testimonial-card__text"
+          data-i18n="testimonios.t2_text"
+        >
+          Tener las ventas y productos en un mismo lugar hace mucho más simple la operación.
+        </p>
+
+        <div class="testimonial-card__author">
+
+          <strong data-i18n="testimonios.t2_name">
+            Carlos
+          </strong>
+
+          <span data-i18n="testimonios.t2_role">
+            Administrador de tienda
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <article class="testimonial-card">
+
+        <span class="testimonial-card__number">
+          03
+        </span>
+
+        <div class="testimonial-card__quote">
+          “
+        </div>
+
+        <p
+          class="testimonial-card__text"
+          data-i18n="testimonios.t3_text"
+        >
+          Los reportes me ayudan a entender qué productos necesitan atención.
+        </p>
+
+        <div class="testimonial-card__author">
+
+          <strong data-i18n="testimonios.t3_name">
+            Valeria
+          </strong>
+
+          <span data-i18n="testimonios.t3_role">
+            Administradora de tienda
+          </span>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
 
 <!-- =========================================================
      HOW IT WORKS
@@ -908,72 +1051,116 @@
     </div>
 
 
-    <article class="pricing-card">
+<article class="pricing-card">
 
-      <div class="pricing-card__top">
+  <div class="pricing-card__top">
 
-        <span
-          data-i18n="precios.plan"
-        >
-          PETSTOCK PLAN
-        </span>
+    <span
+      data-i18n="precios.plan"
+    >
+      PETSTOCK PLAN
+    </span>
 
-        <p class="pricing-card__price">
-          S/ 39.90
-          <small data-i18n="precios.period">
-            / mes
-          </small>
-        </p>
+    <div class="pricing-toggle">
 
-      </div>
-
-
-      <ul class="pricing-card__list">
-
-        <li data-i18n="precios.f1">
-          Gestión de productos e inventario
-        </li>
-
-        <li data-i18n="precios.f2">
-          Registro de ventas y compras
-        </li>
-
-        <li data-i18n="precios.f3">
-          Alertas automáticas de stock mínimo
-        </li>
-
-        <li data-i18n="precios.f4">
-          Cierre y cuadre de caja diario
-        </li>
-
-        <li data-i18n="precios.f5">
-          Reportes y exportación en PDF
-        </li>
-
-        <li data-i18n="precios.f6">
-          Soporte por correo electrónico
-        </li>
-
-      </ul>
-
-
-      <a
-        href="#segmentos"
-        class="btn-primary pricing-card__cta"
-        data-i18n="precios.cta"
+      <button
+        type="button"
+        class="pricing-toggle__button active"
+        data-period="monthly"
+        data-i18n="precios.monthly"
       >
-        Start free for 14 days
-      </a>
+        Mensual
+      </button>
 
-
-      <p
-        class="pricing-card__note"
-        data-i18n="precios.note"
+      <button
+        type="button"
+        class="pricing-toggle__button"
+        data-period="yearly"
+        data-i18n="precios.yearly"
       >
-        No credit card required · Cancel anytime
-      </p>
+        Anual
+      </button>
 
-    </article>
+    </div>
+
+
+    <p class="pricing-card__price">
+
+      <span id="monthly-price">
+        S/ 39.90
+      </span>
+
+      <span
+        id="yearly-price"
+        hidden
+      >
+        S/ 399.00
+      </span>
+
+      <small data-i18n="precios.period">
+        / mes
+      </small>
+
+    </p>
+
+    <p
+      id="pricing-saving"
+      class="pricing-saving"
+      data-i18n="precios.saving"
+      hidden
+    >
+      Ahorras el equivalente a 2 meses.
+    </p>
+
+  </div>
+
+
+  <ul class="pricing-card__list">
+
+    <li data-i18n="precios.f1">
+      Gestión de productos e inventario
+    </li>
+
+    <li data-i18n="precios.f2">
+      Registro de ventas y compras
+    </li>
+
+    <li data-i18n="precios.f3">
+      Alertas automáticas de stock mínimo
+    </li>
+
+    <li data-i18n="precios.f4">
+      Cierre y cuadre de caja diario
+    </li>
+
+    <li data-i18n="precios.f5">
+      Reportes y exportación en PDF
+    </li>
+
+    <li data-i18n="precios.f6">
+      Soporte por correo electrónico
+    </li>
+
+  </ul>
+
+
+  <a
+    href="#segmentos"
+    class="btn-primary pricing-card__cta"
+    data-i18n="precios.cta"
+  >
+    Start free for 14 days
+  </a>
+
+
+  <p
+    class="pricing-card__note"
+    data-i18n="precios.note"
+  >
+    No credit card required · Cancel anytime
+  </p>
+
+</article>
 
   </div>
 
@@ -1547,6 +1734,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   setupFaq();
   setupVideos();
+  setupPricing();
 
 });
 
@@ -1645,6 +1833,78 @@ function setupVideos() {
       .hidden = true;
 
   }
+
+}
+
+
+/* =========================================================
+   PRICING
+========================================================= */
+
+function setupPricing() {
+
+  const buttons =
+    document.querySelectorAll(".pricing-toggle__button");
+
+  const monthlyPrice =
+    document.getElementById("monthly-price");
+
+  const yearlyPrice =
+    document.getElementById("yearly-price");
+
+  const pricingSaving =
+    document.getElementById("pricing-saving");
+
+  if (!buttons.length) {
+    return;
+  }
+
+  buttons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      const period =
+        button.dataset.period;
+
+      buttons.forEach(item => {
+        item.classList.remove("active");
+      });
+
+      button.classList.add("active");
+
+      if (period === "yearly") {
+
+        if (monthlyPrice) {
+          monthlyPrice.hidden = true;
+        }
+
+        if (yearlyPrice) {
+          yearlyPrice.hidden = false;
+        }
+
+        if (pricingSaving) {
+          pricingSaving.hidden = false;
+        }
+
+      } else {
+
+        if (monthlyPrice) {
+          monthlyPrice.hidden = false;
+        }
+
+        if (yearlyPrice) {
+          yearlyPrice.hidden = true;
+        }
+
+        if (pricingSaving) {
+          pricingSaving.hidden = true;
+        }
+
+      }
+
+    });
+
+  });
 
 }
 

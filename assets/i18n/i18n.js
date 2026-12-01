@@ -1,4 +1,5 @@
-let currentLang = "en";
+let currentLang =
+  localStorage.getItem("petstock-language") || "en";
 let translations = {};
 
 
@@ -286,7 +287,10 @@ async function toggleLanguage() {
     currentLang === "en"
       ? "es"
       : "en";
-
+    localStorage.setItem(
+    "petstock-language",
+    currentLang
+    );
 
   try {
 

@@ -1,7 +1,11 @@
+/* =========================================================
+   PRICING
+========================================================= */
+
 #precios {
   padding-block: var(--espacio-seccion);
 
-  background: #FFFFFF;
+  background: #ffffff;
 }
 
 .pricing-card {
@@ -38,7 +42,57 @@
   letter-spacing: 1.5px;
 }
 
+
+/* =========================================================
+   TOGGLE
+========================================================= */
+
+.pricing-toggle {
+  display: inline-flex;
+
+  margin-bottom: 22px;
+
+  padding: 4px;
+
+  background: #ffffff;
+
+  border: 1px solid var(--color-borde);
+
+  border-radius: 999px;
+}
+
+.pricing-toggle__button {
+  min-height: 32px;
+
+  padding: 0 14px;
+
+  border-radius: 999px;
+
+  color: #796c63;
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+.pricing-toggle__button.active {
+  background: var(--color-marron-oscuro);
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   PRICE
+========================================================= */
+
 .pricing-card__price {
+  display: flex;
+
+  align-items: baseline;
+
+  gap: 8px;
+
   margin: 0;
 
   color: var(--color-marron-oscuro);
@@ -61,6 +115,21 @@
 
   font-weight: 400;
 }
+
+.pricing-saving {
+  margin: 12px 0 0;
+
+  color: var(--color-naranja);
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   FEATURES
+========================================================= */
 
 .pricing-card__list {
   display: grid;
@@ -92,6 +161,11 @@
   font-weight: 700;
 }
 
+
+/* =========================================================
+   CTA
+========================================================= */
+
 .pricing-card__cta {
   width: 100%;
 }
@@ -104,6 +178,11 @@
   font-size: 10px;
 }
 
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
 @media (max-width: 500px) {
 
   .pricing-card {
@@ -111,6 +190,15 @@
   }
 
   .pricing-card__price {
-    font-size: 43px;
+    font-size: 42px;
   }
+
+  .pricing-toggle {
+    width: 100%;
+  }
+
+  .pricing-toggle__button {
+    width: 50%;
+  }
+
 }
