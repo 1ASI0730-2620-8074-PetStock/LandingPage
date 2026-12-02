@@ -1,78 +1,199 @@
-/* ==========================================================================
-   PRECIOS — Plan de suscripción de PetStock
-   ========================================================================== */
+/* =========================================================
+   PRICING
+========================================================= */
 
 #precios {
-  background-color: var(--color-fondo);
-  padding-block: var(--sp-6);
-  text-align: center;
+  padding-block: var(--espacio-seccion);
+
+  background: #ffffff;
 }
 
-.precios__encabezado {
-  margin-bottom: var(--sp-5);
-}
+.pricing-card {
+  width: min(100%, 460px);
 
-.precios__encabezado p {
   margin-inline: auto;
+
+  padding: 36px;
+
+  background: var(--color-crema);
+
+  border: 1px solid var(--color-borde);
+
+  border-radius: 5px;
 }
 
-.precios__card {
-  background-color: var(--color-fondo-alterno);
-  border-radius: var(--radio-borde);
-  padding: var(--sp-4);
-  max-width: 360px;
-  margin-inline: auto;
+.pricing-card__top {
+  padding-bottom: 25px;
+
+  border-bottom: 1px solid var(--color-borde);
 }
 
-.precios__monto {
-  font-family: var(--fuente-titulos);
-  color: var(--color-primario);
-  font-size: 2.5rem;
+.pricing-card__top > span {
+  display: block;
+
+  margin-bottom: 16px;
+
+  color: #6e4e2e;
+
+  font-size: 9px;
+
   font-weight: 700;
+
+  letter-spacing: 1.5px;
+}
+
+
+/* =========================================================
+   TOGGLE
+========================================================= */
+
+.pricing-toggle {
+  display: inline-flex;
+
+  margin-bottom: 22px;
+
+  padding: 4px;
+
+  background: #ffffff;
+
+  border: 1px solid var(--color-borde);
+
+  border-radius: 999px;
+}
+
+.pricing-toggle__button {
+  min-height: 32px;
+
+  padding: 0 14px;
+
+  border-radius: 999px;
+
+  color: #796c63;
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+.pricing-toggle__button.active {
+  background: var(--color-marron-oscuro);
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.pricing-card__price {
+  display: flex;
+
+  align-items: baseline;
+
+  gap: 8px;
+
   margin: 0;
+
+  color: var(--color-marron-oscuro);
+
+  font-family: var(--fuente-titulos);
+
+  font-size: 52px;
+
+  font-weight: 700;
+
+  line-height: 1;
 }
 
-.precios__monto span {
-  font-size: var(--fs-body);
+.pricing-card__price small {
+  color: #796c63;
+
+  font-family: var(--fuente-texto);
+
+  font-size: 14px;
+
   font-weight: 400;
-  color: var(--color-texto);
 }
 
-.precios__lista {
-  text-align: left;
-  margin-bottom: var(--sp-3);
-}
+.pricing-saving {
+  margin: 12px 0 0;
 
-.precios__lista li {
-  padding-block: var(--sp-1);
-  color: var(--color-texto);
-  font-size: var(--fs-small);
-}
+  color: var(--color-naranja);
 
-.precios__lista li::before {
-  content: "✓ ";
-  color: var(--color-primario);
+  font-size: 10px;
+
   font-weight: 700;
 }
 
-.precios__boton {
-  background-color: var(--color-primario);
-  color: var(--color-blanco);
-  padding: var(--sp-2) var(--sp-3);
-  border-radius: var(--radio-borde-chico);
-  font-family: var(--fuente-titulos);
-  font-weight: 600;
+
+/* =========================================================
+   FEATURES
+========================================================= */
+
+.pricing-card__list {
+  display: grid;
+
+  gap: 13px;
+
+  padding: 28px 0;
+}
+
+.pricing-card__list li {
+  position: relative;
+
+  padding-left: 22px;
+
+  color: var(--color-texto);
+
+  font-size: 13px;
+}
+
+.pricing-card__list li::before {
+  content: "✓";
+
+  position: absolute;
+
+  left: 0;
+
+  color: var(--color-naranja);
+
+  font-weight: 700;
+}
+
+
+
+.pricing-card__cta {
   width: 100%;
-  transition: background-color var(--transicion);
 }
 
-.precios__boton:hover {
-  background-color: var(--color-primario-hover);
+.pricing-card__note {
+  margin: 14px 0 0;
+
+  text-align: center;
+
+  font-size: 10px;
 }
 
-.precios__nota {
-  font-size: 0.75rem;
-  color: var(--color-texto-suave);
-  margin-top: var(--sp-2);
-  margin-bottom: 0;
+
+
+
+@media (max-width: 500px) {
+
+  .pricing-card {
+    padding: 28px 22px;
+  }
+
+  .pricing-card__price {
+    font-size: 42px;
+  }
+
+  .pricing-toggle {
+    width: 100%;
+  }
+
+  .pricing-toggle__button {
+    width: 50%;
+  }
+
 }

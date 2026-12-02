@@ -1,442 +1,2372 @@
-<!DOCTYPE html>
-<html lang="es">
+﻿<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PetStock</title>
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>PetStock | Inventory and sales management for pet shops</title>
+
+  <meta
+    name="description"
+    content="PetStock helps pet shops in Peru control inventory, sales, purchases and cash shifts from one simple web application."
+  >
+
+  <meta
+    name="keywords"
+    content="pet shop inventory, pet store sales, stock alerts, cash shift, Peru, PetStock"
+  >
+
+  <meta
+    name="author"
+    content="Nexora"
+  >
+
+  <meta
+    property="og:title"
+    content="PetStock"
+  >
+
+  <meta
+    property="og:description"
+    content="Inventory and sales management for pet shops."
+  >
+
+  <meta
+    property="og:image"
+    content="assets/Dashboard.png"
+  >
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+  
+
+  <link rel="icon" type="image/png" href="assets/logo-petstock.png">
+
+
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&display=swap"
+    rel="stylesheet"
+  >
+
   <link rel="stylesheet" href="styles/general.css">
   <link rel="stylesheet" href="styles/beneficios.css">
   <link rel="stylesheet" href="styles/como-funciona.css">
   <link rel="stylesheet" href="styles/precios.css">
+  <link rel="stylesheet" href="styles/segmentos.css">
   <link rel="stylesheet" href="styles/vistas-previas.css">
+  <link rel="stylesheet" href="styles/videos.css">
+  <link rel="stylesheet" href="styles/final-cta.css">
   <link rel="stylesheet" href="styles/faq.css">
   <link rel="stylesheet" href="styles/footer.css">
+<link rel="stylesheet" href="styles/overrides.css">
 </head>
+
 <body>
 
-  <!-- ELEMENTO DE ACCESIBILIDAD PARA EL LECTOR DE PANTALLA -->
-  <div id="lang-announcer" role="status" aria-live="polite" class="visually-hidden"></div>
+<a
+  href="#main-content"
+  class="skip-link"
+  data-i18n="accessibility.skip"
+>
+  Skip to content
+</a>
 
-  <!-- NAVBAR LIMPIO (SIN ESTILOS EN LÍNEA QUE GENEREN CAJAS FLOTANTES) -->
-  <nav class="navbar" role="navigation" aria-label="Main navigation">
-      <!-- Logo y nombre -->
-      <a href="#hero" class="nav-logo">
-        <span>PetStock</span>
-      </a>
+<div
+  id="lang-announcer"
+  role="status"
+  aria-live="polite"
+  class="visually-hidden"
+></div>
 
-      <!-- Enlaces centrales del Navbar con data-i18n -->
-      <div class="nav-collapse">
-          <ul>
-              <li><a href="#beneficios" data-i18n="nav.beneficios">Beneficios</a></li>
-              <li><a href="#como-funciona" data-i18n="nav.comoFunciona">Cómo funciona</a></li>
-              <li><a href="#precios" data-i18n="nav.precios">Precios</a></li>
-              <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
-          </ul>
-      </div>
 
-      <!-- Acciones derechas -->
-      <div class="nav-actions">
-          <button
-              class="lang-toggle"
-              onclick="toggleLanguage()"
-              aria-label="Switch to English"
-              id="lang-toggle-btn"
-          >
-              <span class="lang-code" id="lang-code" aria-hidden="true">ES</span>
-              <span class="lang-flag-pill" id="lang-flag" aria-hidden="true">🇵🇪</span>
-          </button>
-          <a href="https://petstock-frontend.onrender.com/login"
-   class="btn-login"
-   target="_blank"
-   rel="noopener noreferrer"
-   data-i18n="nav.login">Iniciar sesión</a>
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
 
-          <a href="#precios" class="btn-join" data-i18n="nav.join">Unirse</a>
-      </div>
-  </nav>
+<nav
+  class="navbar"
+  aria-label="Main navigation"
+  data-i18n-aria-label="accessibility.mainNavigation"
+>
+<a href="#hero" class="nav-logo" aria-label="PetStock home">
+  <img src="assets/logo-petstock-cropped.png" alt="PetStock" class="nav-logo__image">
+</a>
 
-  <!-- SECCIÓN HERO -->
-  <section id="hero" class="hero-section">
-    <div class="contenedor">
-      <h2 data-i18n="hero.title">Controla tu tienda de mascotas sin enredos</h2>
-      <p data-i18n="hero.subtitle">El inventario, las ventas y las alertas de stock mínimo organizadas en un solo lugar de forma simple y rápida.</p>
-      <a href="#precios" class="btn-hero-cta" data-i18n="hero.cta">Empieza gratis 14 días</a>
-    </div>
-  </section>
+  <div class="nav-collapse">
+    <ul>
 
-  <!-- SECCIÓN BENEFICIOS -->
-  <section id="beneficios">
-    <div class="contenedor">
-      <div class="beneficios__encabezado">
-        <h2 data-i18n="beneficios.title">Todo lo que tu veterinaria o tienda necesita para crecer</h2>
-        <p data-i18n="beneficios.subtitle">Olvídese de los cuadernos y elimine las pérdidas por falta de stock.</p>
-      </div>
-      <div class="beneficios__grid">
-        <div class="beneficio">
-          <div class="beneficio__icono">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8L12 3 3 8v8l9 5 9-5V8Z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>
-          </div>
-          <h3 data-i18n="beneficios.b1_title">Inventario bajo control</h3>
-          <p data-i18n="beneficios.b1_desc">Conoce tus existencias en todo momento.</p>
-        </div>
-        <div class="beneficio">
-          <div class="beneficio__icono">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a5 5 0 0 0-5 5c0 5-2 6-2 7h14c0-1-2-2-2-7a5 5 0 0 0-5-5Z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
-          </div>
-          <h3 data-i18n="beneficios.b2_title">Alertas inteligentes</h3>
-          <p data-i18n="beneficios.b2_desc">Detecta productos con stock bajo a tiempo.</p>
-        </div>
-        <div class="beneficio">
-          <div class="beneficio__icono">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M2 3h3l2.2 11.4a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 7H6"/></svg>
-          </div>
-          <h3 data-i18n="beneficios.b3_title">Ventas más simples</h3>
-          <p data-i18n="beneficios.b3_desc">Registra tus ventas de manera rápida y sencilla.</p>
-        </div>
-        <div class="beneficio">
-          <div class="beneficio__icono">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M11 20V4"/><path d="M18 20v-7"/></svg>
-          </div>
-          <h3 data-i18n="beneficios.b4_title">Decisiones con datos</h3>
-          <p data-i18n="beneficios.b4_desc">Identifica productos de mayor y menor movimiento.</p>
-        </div>
-        <div class="beneficio">
-          <div class="beneficio__icono">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c0-3.3 2.5-5.5 5.5-5.5s5.5 2.2 5.5 5.5"/><path d="M16 8.2a3 3 0 1 1 3.6 3"/><path d="M15.5 13.7c2.4.4 4.2 2.4 4.2 5.3"/></svg>
-          </div>
-          <h3 data-i18n="beneficios.b5_title">Clientes organizados</h3>
-          <p data-i18n="beneficios.b5_desc">Consulta información e historial de compras.</p>
-        </div>
-        <div class="beneficio">
-          <div class="beneficio__icono">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
-          </div>
-          <h3 data-i18n="beneficios.b6_title">Más tiempo para tu negocio</h3>
-          <p data-i18n="beneficios.b6_desc">Reduce tareas manuales y mantén todo centralizado.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <li>
+        <a
+          href="#beneficios"
+          data-i18n="nav.beneficios"
+        >
+          Benefits
+        </a>
+      </li>
 
-  <!-- SECCIÓN CÓMO FUNCIONA -->
-  <section id="como-funciona">
-    <div class="contenedor">
-      <div class="como-funciona__encabezado">
-        <h2 data-i18n="comoFunciona.title">Empieza a optimizar tu local en solo 3 pasos</h2>
-        <p data-i18n="comoFunciona.subtitle">Una plataforma intuitiva creada especialmente para tenderos modernos.</p>
-      </div>
-      <div class="como-funciona__grid">
-        <div class="paso">
-          <div class="paso__numero">1</div>
-          <h3 data-i18n="comoFunciona.p1_title">Regístrate</h3>
-          <p data-i18n="comoFunciona.p1_desc">Crea tu cuenta en minutos y configura los datos de tu tienda.</p>
-        </div>
-        <div class="paso">
-          <div class="paso__numero">2</div>
-          <h3 data-i18n="comoFunciona.p2_title">Carga tu catálogo</h3>
-          <p data-i18n="comoFunciona.p2_desc">Registra tus productos y define tu stock mínimo.</p>
-        </div>
-        <div class="paso">
-          <div class="paso__numero">3</div>
-          <h3 data-i18n="comoFunciona.p3_title">Vende y controla tu inventario</h3>
-          <p data-i18n="comoFunciona.p3_desc">Registra tus ventas. El stock se actualiza solo.</p>
-        </div>
-        <div class="paso">
-          <div class="paso__numero">4</div>
-          <h3 data-i18n="comoFunciona.p4_title">Recibe alertas a tiempo</h3>
-          <p data-i18n="comoFunciona.p4_desc">Te avisamos antes de que algo se agote.</p>
-        </div>
-        <div class="paso">
-          <div class="paso__numero">5</div>
-          <h3 data-i18n="comoFunciona.p5_title">Toma mejores decisiones</h3>
-          <p data-i18n="comoFunciona.p5_desc">Consulta tus reportes cuando los necesites.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <li>
+        <a
+          href="#como-funciona"
+          data-i18n="nav.comoFunciona"
+        >
+          How it works
+        </a>
+      </li>
 
-  <!-- SECCIÓN PRECIOS -->
-  <section id="precios">
-    <div class="contenedor">
-      <div class="precios__encabezado">
-        <h2 data-i18n="precios.title">Un plan simple, pensado para tu tienda</h2>
-        <p data-i18n="precios.subtitle">Todo incluido, siempre.</p>
-      </div>
-      <div class="precios__card">
-        <p class="precios__monto">S/ 39.90<span data-i18n="precios.period">/ mes</span></p>
-        <ul class="precios__lista">
-          <li data-i18n="precios.f1">Gestión ilimitada de productos e inventario</li>
-          <li data-i18n="precios.f2">Registro de ventas y compras</li>
-          <li data-i18n="precios.f3">Alertas automáticas de stock mínimo</li>
-          <li data-i18n="precios.f4">Cierre y cuadre de caja diario</li>
-          <li data-i18n="precios.f5">Reportes y exportación en PDF</li>
-          <li data-i18n="precios.f6">Soporte por correo electrónico</li>
-        </ul>
-        <button class="precios__boton" data-i18n="precios.cta">Empieza gratis 14 días</button>
-        <p class="precios__nota" data-i18n="precios.note">Sin tarjeta de crédito · Cancela cuando quieras</p>
-      </div>
-    </div>
-  </section>
+      <li>
+        <a
+          href="#segmentos"
+          data-i18n="nav.segmentos"
+        >
+          For your store
+        </a>
+      </li>
 
-  <!-- SECCIÓN VISTAS PREVIAS -->
-  <section id="vistas-previas">
-    <div class="contenedor vistas-previas__contenido">
-      <div class="vistas-previas__texto">
-        <h2 data-i18n="vistasPrevias.title">Información clara para actuar en el momento.</h2>
-        <p data-i18n="vistasPrevias.desc">Desde el Dashboard puedes revisar alertas, registrar ventas y consultar el estado de tu tienda sin saltar entre cuadernos.</p>
-        <ul class="vistas-previas__lista">
-          <li data-i18n="vistasPrevias.l1">Acciones rápidas</li>
-          <li data-i18n="vistasPrevias.l2">Alertas de stock</li>
-          <li data-i18n="vistasPrevias.l3">Registro de ventas</li>
-        </ul>
-      </div>
-      <div class="vistas-previas__imagenes">
-        <img class="imagen-flotante imagen-flotante--atras" src="assets/Stock.png" alt="Pantalla de productos con bajo stock en PetStock">
-        <img class="imagen-flotante imagen-flotante--lado" src="assets/Proveedor.png" alt="Pantalla de selección de proveedor en PetStock">
-        <img class="imagen-flotante imagen-flotante--frente" src="assets/Dashboard.png" alt="Pantalla principal del Dashboard en PetStock">
-      </div>
-    </div>
-  </section>
+      <li>
+        <a
+          href="#precios"
+          data-i18n="nav.precios"
+        >
+          Pricing
+        </a>
+      </li>
 
-  <!-- SECCIÓN FAQ -->
-  <section id="faq">
-    <div class="faq__contenedor">
-      <p class="faq__sobretitulo" data-i18n="faq.tag">PREGUNTAS FRECUENTES</p>
-      <h2 class="faq__titulo" data-i18n="faq.title">Respuestas antes de empezar.</h2>
-      
-      <div class="faq__lista">
-        <div class="faq__item">
-          <div class="faq__pregunta-header">
-            <h3 class="faq__pregunta" data-i18n="faq.q1">¿PetStock funciona desde el celular?</h3>
-            <span class="faq__icono">+</span>
-          </div>
-          <div class="faq__respuesta">
-            <p data-i18n="faq.a1">Sí, PetStock es una plataforma web. Puedes acceder a tu cuenta desde el navegador de tu celular, tablet o computadora de forma cómoda y sin necesidad de instalar nada extra.</p>
-          </div>
-        </div>
+      <li>
+        <a
+          href="#testimonios"
+          data-i18n="nav.testimonios"
+        >
+         Testimonials
+        </a>
+      </li>
 
-        <div class="faq__item">
-          <div class="faq__pregunta-header">
-            <h3 class="faq__pregunta" data-i18n="faq.q2">¿Puedo registrar productos con stock mínimo?</h3>
-            <span class="faq__icono">+</span>
-          </div>
-          <div class="faq__respuesta">
-            <p data-i18n="faq.a2">¡Por supuesto! Al registrar tus productos puedes definir un nivel de stock mínimo. El sistema te alertará a tiempo cuando las existencias bajen de ese límite para evitar que te quedes sin productos.</p>
-          </div>
-        </div>
+      <li>
+        <a
+          href="#videos"
+          data-i18n="nav.videos"
+        >
+          Videos
+        </a>
+      </li>
 
-        <div class="faq__item">
-          <div class="faq__pregunta-header">
-            <h3 class="faq__pregunta" data-i18n="faq.q3">¿Puedo revisar las compras de mis clientes?</h3>
-            <span class="faq__icono">+</span>
-          </div>
-          <div class="faq__respuesta">
-            <p data-i18n="faq.a3">Sí, PetStock guarda un historial completo de tus ventas. Podrás consultar la información de tus clientes y sus compras anteriores para mantener todo organizado y tomar decisiones con datos.</p>
-          </div>
-        </div>
+      <li>
+        <a
+          href="#faq"
+          data-i18n="nav.faq"
+        >
+          FAQ
+        </a>
+      </li>
 
-        <div class="faq__item">
-          <div class="faq__pregunta-header">
-            <h3 class="faq__pregunta" data-i18n="faq.q4">¿Necesito conocimientos técnicos para usar PetStock?</h3>
-            <span class="faq__icono">+</span>
-          </div>
-          <div class="faq__respuesta">
-            <p data-i18n="faq.a4">Para nada. Hemos diseñado la interfaz con colores claros y tipografías legibles para que administrar tu tienda sea muy intuitivo. Es la herramienta ideal para quienes buscan simplicidad en su día a día.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    </ul>
+  </div>
 
-<!-- FOOTER -->
 
-<footer class="footer">
-  <div class="footer__contenedor">
+  <div class="nav-actions">
 
-<div class="footer__marca">
-  <h2 class="footer__logo" data-i18n="footer.brand">PetStock</h2>
-  <p class="footer__eslogan" data-i18n="footer.slogan">
-    Gestión simple para tiendas de mascotas.
-  </p>
-</div>
+    <button
+      id="lang-toggle-btn"
+      class="lang-toggle"
+      type="button"
+      onclick="toggleLanguage()"
+      aria-label="Switch to Spanish"
+    >
+      <span id="lang-code">ES</span>
+      <span id="lang-flag" aria-hidden="true">🇵🇪</span>
+    </button>
 
-<div class="footer__enlaces">
+    <a
+      href="https://petstock-frontend.onrender.com/login"
+      class="btn-login"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-i18n="nav.login"
+    >
+      Sign in
+    </a>
 
-  <ul class="footer__lista">
-    <li>
-      <a href="#" onclick="abrirFooterModal('terminos'); return false;" data-i18n="footer.terms">
-        Términos y condiciones
-      </a>
-    </li>
-
-    <li>
-      <a href="#" onclick="abrirFooterModal('ayuda'); return false;" data-i18n="footer.help">
-        Centro de ayuda
-      </a>
-    </li>
-  </ul>
-
-  <ul class="footer__lista">
-    <li>
-      <a href="#" onclick="abrirFooterModal('privacidad'); return false;" data-i18n="footer.privacy">
-        Política de privacidad
-      </a>
-    </li>
-
-    <li>
-      <a href="#" onclick="abrirFooterModal('correo'); return false;" data-i18n="footer.email">
-        Correo
-      </a>
-    </li>
-  </ul>
-
-</div>
-
-<div class="footer__copyright">
-  <p data-i18n="footer.copyright">© 2026 PetStock</p>
-</div>
+    <a
+      href="#segmentos"
+      class="btn-join"
+      data-i18n="nav.join"
+    >
+      Join
+    </a>
 
   </div>
+
+</nav>
+
+
+<main id="main-content">
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section
+  id="hero"
+  class="hero-section"
+>
+
+  <div class="contenedor hero__grid">
+
+    <div class="hero__content">
+
+      <span
+        class="section-tag"
+        data-i18n="hero.tag"
+      >
+        PETSTOCK
+      </span>
+
+      <h1 data-i18n="hero.title">
+        Controla tu stock y tus ventas sin depender de cuadernos.
+      </h1>
+
+      <p data-i18n="hero.subtitle">
+        PetStock reúne productos, inventario, ventas, proveedores y reportes para que puedas administrar tu tienda con más orden cada día.
+      </p>
+
+      <div class="hero__actions">
+
+        <a
+          href="#segmentos"
+          class="btn-primary"
+          data-i18n="hero.cta"
+        >
+          Start free
+        </a>
+
+        <a
+          href="#como-funciona"
+          class="text-link"
+          data-i18n="hero.secondary"
+        >
+          See how it works →
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="hero__visual">
+
+      <div class="browser-frame">
+
+        <div class="browser-bar">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="dashboard-preview">
+
+          <img
+            src="assets/images/dashboard.webp"
+            alt=""
+            data-i18n-alt="vistasPrevias.dashboardAlt"
+            class="hero-dashboard-image"
+          >
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================================================
+     PROBLEM
+========================================================= -->
+
+<section
+  id="problema"
+  class="problem-section"
+>
+
+  <div class="contenedor">
+
+    <div class="problem__heading">
+
+      <span
+        class="section-tag"
+        data-i18n="problem.tag"
+      >
+        THE PROBLEM
+      </span>
+
+      <h2 data-i18n="problem.title">
+        Cuando el control está en papeles, los problemas aparecen tarde.
+      </h2>
+
+    </div>
+
+
+    <div class="problem__grid">
+
+      <article class="problem__main">
+
+        <div class="problem__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8L12 3 3 8v8l9 5 9-5V8Z"/><path d="M9 11l6 4M15 11l-6 4"/></svg></div>
+        <span>01</span>
+
+        <h3 data-i18n="problem.mainTitle">
+          Un producto se agota y el cliente se va.
+        </h3>
+
+        <p data-i18n="problem.mainText">
+          Sin una alerta visible, el faltante suele detectarse cuando ya se perdió la venta.
+        </p>
+
+      </article>
+
+
+      <div class="problem__side">
+
+        <article class="problem__card">
+
+          <div class="problem__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="M13.5 6.5l4 4"/></svg></div>
+          <span>02</span>
+
+          <h3 data-i18n="problem.card2Title">
+            Ventas anotadas a mano
+          </h3>
+
+          <p data-i18n="problem.card2Text">
+            Un error de registro puede afectar la operación de tu tienda.
+          </p>
+
+        </article>
+
+
+        <article class="problem__card">
+
+          <div class="problem__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M14 6.5h3a2 2 0 0 1 2 2V11M10 17.5H7a2 2 0 0 1-2-2V13"/></svg></div>
+          <span>03</span>
+
+          <h3 data-i18n="problem.card3Title">
+            Datos repartidos
+          </h3>
+
+          <p data-i18n="problem.card3Text">
+            La información termina separada entre Excel, papeles y mensajes.
+          </p>
+
+        </article>
+
+
+        <article class="problem__card">
+
+          <div class="problem__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <span>04</span>
+
+          <h3 data-i18n="problem.card4Title">
+            Productos sin movimiento
+          </h3>
+
+          <p data-i18n="problem.card4Text">
+            Algunos artículos permanecen en inventario sin que el negocio lo detecte a tiempo.
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     BENEFITS
+========================================================= -->
+
+<section
+  id="beneficios"
+  class="benefits-section"
+>
+
+  <div class="contenedor">
+
+    <div class="section-heading">
+
+      <span
+        class="section-tag"
+        data-i18n="beneficios.tag"
+      >
+        BENEFITS
+      </span>
+
+      <h2 data-i18n="beneficios.title">
+        Todo lo que tu tienda necesita para trabajar mejor.
+      </h2>
+
+      <p data-i18n="beneficios.subtitle">
+        Herramientas simples para mantener bajo control tu inventario, ventas, clientes y decisiones.
+      </p>
+
+    </div>
+
+
+    <div class="beneficios__grid">
+
+      <article class="beneficio">
+        <div class="beneficio__icono">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 8L12 3 3 8v8l9 5 9-5V8Z"/>
+            <path d="M3 8l9 5 9-5"/>
+            <path d="M12 13v8"/>
+          </svg>
+        </div>
+
+        <span class="beneficio__number">01</span>
+
+        <h3 data-i18n="beneficios.b1_title">
+          Inventario bajo control
+        </h3>
+
+        <p data-i18n="beneficios.b1_desc">
+          Conoce tus existencias y detecta productos con stock bajo.
+        </p>
+      </article>
+
+
+      <article class="beneficio">
+        <div class="beneficio__icono">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3a5 5 0 0 0-5 5c0 5-2 6-2 7h14c0-1-2-2-2-7a5 5 0 0 0-5-5Z"/>
+            <path d="M10 19a2 2 0 0 0 4 0"/>
+          </svg>
+        </div>
+
+        <span class="beneficio__number">02</span>
+
+        <h3 data-i18n="beneficios.b2_title">
+          Alertas inteligentes
+        </h3>
+
+        <p data-i18n="beneficios.b2_desc">
+          Recibe alertas antes de que un producto importante se agote.
+        </p>
+      </article>
+
+
+      <article class="beneficio">
+        <div class="beneficio__icono">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="9" cy="20" r="1.4"/>
+            <circle cx="17" cy="20" r="1.4"/>
+            <path d="M2 3h3l2.2 11.4a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 7H6"/>
+          </svg>
+        </div>
+
+        <span class="beneficio__number">03</span>
+
+        <h3 data-i18n="beneficios.b3_title">
+          Ventas más simples
+        </h3>
+
+        <p data-i18n="beneficios.b3_desc">
+          Registra operaciones y mantén actualizada la información de tu tienda.
+        </p>
+      </article>
+
+
+      <article class="beneficio">
+        <div class="beneficio__icono">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 20V10"/>
+            <path d="M11 20V4"/>
+            <path d="M18 20v-7"/>
+          </svg>
+        </div>
+
+        <span class="beneficio__number">04</span>
+
+        <h3 data-i18n="beneficios.b4_title">
+          Decisiones con datos
+        </h3>
+
+        <p data-i18n="beneficios.b4_desc">
+          Identifica productos de mayor y menor movimiento.
+        </p>
+      </article>
+
+
+      <article class="beneficio">
+        <div class="beneficio__icono">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="9" cy="8" r="3.2"/>
+            <path d="M3.5 19c0-3.3 2.5-5.5 5.5-5.5s5.5 2.2 5.5 5.5"/>
+            <path d="M16 8.2a3 3 0 1 1 3.6 3"/>
+            <path d="M15.5 13.7c2.4.4 4.2 2.4 4.2 5.3"/>
+          </svg>
+        </div>
+
+        <span class="beneficio__number">05</span>
+
+        <h3 data-i18n="beneficios.b5_title">
+          Clientes organizados
+        </h3>
+
+        <p data-i18n="beneficios.b5_desc">
+          Consulta información e historial de compras.
+        </p>
+      </article>
+
+
+      <article class="beneficio">
+        <div class="beneficio__icono">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3.2 2"/>
+          </svg>
+        </div>
+
+        <span class="beneficio__number">06</span>
+
+        <h3 data-i18n="beneficios.b6_title">
+          Más tiempo para tu negocio
+        </h3>
+
+        <p data-i18n="beneficios.b6_desc">
+          Reduce tareas manuales y mantén todo centralizado.
+        </p>
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================================================
+     TESTIMONIALS
+========================================================= -->
+
+<section
+  id="testimonios"
+  class="testimonials-section"
+>
+
+  <div class="contenedor">
+
+    <div class="section-heading">
+
+      <span
+        class="section-tag"
+        data-i18n="testimonios.tag"
+      >
+        TESTIMONIOS
+      </span>
+
+      <h2 data-i18n="testimonios.title">
+        Lo que importa es cómo trabaja tu tienda cada día.
+      </h2>
+
+      <p data-i18n="testimonios.subtitle">
+        Una experiencia más ordenada para quienes necesitan controlar su negocio sin complicaciones.
+      </p>
+
+    </div>
+
+
+    <div class="testimonials-grid">
+
+      <article class="testimonial-card">
+
+        <span class="testimonial-card__number">
+          01
+        </span>
+
+        <div class="testimonial-card__quote">
+          “
+        </div>
+
+        <p
+          class="testimonial-card__text"
+          data-i18n="testimonios.t1_text"
+        >
+          Registrar productos y ventas me resultó muy fácil, y los dos flujos se sienten bien conectados.
+        </p>
+
+        <div class="testimonial-card__author">
+
+          <i class="avatar avatar--1" aria-hidden="true">DC</i>
+          <strong data-i18n="testimonios.t1_name">
+            Danitza Curi
+          </strong>
+
+          <span data-i18n="testimonios.t1_role">
+            Tienda de mascotas, Surco
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <article class="testimonial-card">
+
+        <span class="testimonial-card__number">
+          02
+        </span>
+
+        <div class="testimonial-card__quote">
+          “
+        </div>
+
+        <p
+          class="testimonial-card__text"
+          data-i18n="testimonios.t2_text"
+        >
+          Registrar una orden de compra es tan sencillo como pedir por WhatsApp, con la ventaja de que el historial queda guardado.
+        </p>
+
+        <div class="testimonial-card__author">
+
+          <i class="avatar avatar--2" aria-hidden="true">GD</i>
+          <strong data-i18n="testimonios.t2_name">
+            Gabriela Díaz
+          </strong>
+
+          <span data-i18n="testimonios.t2_role">
+            Tienda especializada, Miraflores
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <article class="testimonial-card">
+
+        <span class="testimonial-card__number">
+          03
+        </span>
+
+        <div class="testimonial-card__quote">
+          “
+        </div>
+
+        <p
+          class="testimonial-card__text"
+          data-i18n="testimonios.t3_text"
+        >
+          Todo el recorrido me pareció claro y natural. Con PetStock centralizo proveedores, historial de clientes y reportes en PDF.
+        </p>
+
+        <div class="testimonial-card__author">
+
+          <i class="avatar avatar--3" aria-hidden="true">LN</i>
+          <strong data-i18n="testimonios.t3_name">
+            Lia Nuñez
+          </strong>
+
+          <span data-i18n="testimonios.t3_role">
+            Boutique premium, San Borja
+          </span>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<section
+  id="como-funciona"
+  class="how-section"
+>
+
+  <div class="contenedor">
+
+
+    <div class="section-heading how-section__heading">
+
+      <span
+        class="section-tag"
+        data-i18n="comoFunciona.tag"
+      >
+        A SIMPLE FLOW
+      </span>
+
+      <h2 data-i18n="comoFunciona.title">
+        Register, control and decide with your store information.
+      </h2>
+
+      <p data-i18n="comoFunciona.subtitle">
+        A clear way to manage the main tasks of your business.
+      </p>
+
+    </div>
+
+
+    <!-- =====================================================
+         STEP 01
+    ====================================================== -->
+
+    <article class="how-step">
+
+      <div class="how-step__content">
+
+        <span class="how-step__number">
+          01
+        </span>
+
+        <h3 data-i18n="comoFunciona.p1_title">
+          Register your products
+        </h3>
+
+        <p data-i18n="comoFunciona.p1_desc">
+          Add categories, price, minimum stock and supplier.
+        </p>
+
+        <ul class="how-step__list">
+
+          <li data-i18n="comoFunciona.p1_item1">
+            Product information
+          </li>
+
+          <li data-i18n="comoFunciona.p1_item2">
+            Stock control
+          </li>
+
+          <li data-i18n="comoFunciona.p1_item3">
+            Supplier management
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <div class="how-step__visual">
+
+        <div class="how-step__image-frame">
+
+          <img
+            src="assets/images/catalog.webp"
+            alt=""
+            data-i18n-alt="comoFunciona.p1_alt"
+            loading="lazy"
+          >
+
+        </div>
+
+      </div>
+
+    </article>
+
+
+    <!-- =====================================================
+         STEP 02
+    ====================================================== -->
+
+    <article class="how-step how-step--reverse">
+
+      <div class="how-step__content">
+
+        <span class="how-step__number">
+          02
+        </span>
+
+        <h3 data-i18n="comoFunciona.p2_title">
+          Register sales and purchases
+        </h3>
+
+        <p data-i18n="comoFunciona.p2_desc">
+          Every operation keeps your inventory updated.
+        </p>
+
+        <ul class="how-step__list">
+
+          <li data-i18n="comoFunciona.p2_item1">
+            Register sales
+          </li>
+
+          <li data-i18n="comoFunciona.p2_item2">
+            Manage purchases
+          </li>
+
+          <li data-i18n="comoFunciona.p2_item3">
+            Keep stock updated
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <div class="how-step__visual">
+
+        <div class="how-step__image-frame">
+
+          <img
+            src="assets/images/cash-register.webp"
+            alt=""
+            data-i18n-alt="comoFunciona.p2_alt"
+            loading="lazy"
+          >
+
+        </div>
+
+      </div>
+
+    </article>
+
+
+    <!-- =====================================================
+         STEP 03
+    ====================================================== -->
+
+    <article class="how-step">
+
+      <div class="how-step__content">
+
+        <span class="how-step__number">
+          03
+        </span>
+
+        <h3 data-i18n="comoFunciona.p3_title">
+          Review alerts and reports
+        </h3>
+
+        <p data-i18n="comoFunciona.p3_desc">
+          Identify shortages and review product movement.
+        </p>
+
+        <ul class="how-step__list">
+
+          <li data-i18n="comoFunciona.p3_item1">
+            Stock alerts
+          </li>
+
+          <li data-i18n="comoFunciona.p3_item2">
+            Business reports
+          </li>
+
+          <li data-i18n="comoFunciona.p3_item3">
+            Product movement
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <div class="how-step__visual">
+
+        <div class="how-step__image-frame">
+
+          <img
+            src="assets/images/inventory-alerts.webp"
+            alt=""
+            data-i18n-alt="comoFunciona.p3_alt"
+            loading="lazy"
+          >
+
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+```
+
+<!-- =========================================================
+     SEGMENTS
+========================================================= -->
+
+<section
+  id="segmentos"
+  class="segments-section"
+>
+
+  <div class="contenedor">
+
+    <div class="section-heading">
+
+      <span
+        class="section-tag"
+        data-i18n="segmentos.tag"
+      >
+        PARA TU TIENDA
+      </span>
+
+      <h2 data-i18n="segmentos.title">
+        Cada tienda tiene una forma distinta de trabajar.
+      </h2>
+
+      <p data-i18n="segmentos.subtitle">
+        Elige la experiencia inicial que mejor representa a tu negocio.
+      </p>
+
+    </div>
+
+
+    <div class="segments-grid">
+
+      <!-- ==========================================
+           SEGMENTO 1
+      =========================================== -->
+
+      <article class="segment-card segment-card--primary">
+
+        <div class="segment-card__image">
+
+          <!--
+            MAÑANA SOLO CAMBIA EL src:
+
+            assets/images/petshop-store.webp
+          -->
+
+          <img
+            src="assets/images/frequent-store.webp"
+            alt=""
+            data-i18n-alt="segmentos.frequent.imageAlt"
+            class="segment-image"
+            loading="lazy"
+          >
+
+        </div>
+
+
+        <div class="segment-card__content">
+
+          <span
+            class="segment-card__tag"
+            data-i18n="segmentos.frequent.tag"
+          >
+            TIENDAS DE MASCOTAS
+          </span>
+
+
+          <h3 data-i18n="segmentos.frequent.title">
+            Evita quedarte sin los productos que más te piden.
+          </h3>
+
+
+          <p data-i18n="segmentos.frequent.desc">
+            Controla stock disponible, ventas y reposición para atender al cliente sin perder oportunidades.
+          </p>
+
+
+          <ul>
+
+            <li data-i18n="segmentos.frequent.b1">
+              Control de stock de alta rotación
+            </li>
+
+            <li data-i18n="segmentos.frequent.b2">
+              Alertas de reposición
+            </li>
+
+            <li data-i18n="segmentos.frequent.b3">
+              Ventas rápidas
+            </li>
+
+          </ul>
+
+
+          <a
+            href="https://petstock-frontend.onrender.com/register?segment=frequent"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+            data-i18n="segmentos.frequent.cta"
+          >
+            Quiero controlar mi stock
+          </a>
+
+        </div>
+
+      </article>
+
+
+      <!-- ==========================================
+           SEGMENTO 2
+      =========================================== -->
+
+      <article class="segment-card segment-card--secondary">
+
+        <div class="segment-card__image">
+
+          <!--
+            MAÑANA SOLO CAMBIA EL src:
+
+            assets/images/specialized-store.webp
+          -->
+
+          <img
+            src="assets/images/specialized-store.webp"
+            alt=""
+            data-i18n-alt="segmentos.premium.imageAlt"
+            class="segment-image"
+            loading="lazy"
+          >
+
+        </div>
+
+
+        <div class="segment-card__content">
+
+          <span
+            class="segment-card__tag"
+            data-i18n="segmentos.premium.tag"
+          >
+            NEGOCIOS ESPECIALIZADOS
+          </span>
+
+
+          <h3 data-i18n="segmentos.premium.title">
+            Conoce qué productos se mueven y cuáles necesitan atención.
+          </h3>
+
+
+          <p data-i18n="segmentos.premium.desc">
+            Revisa el comportamiento de tus productos y toma decisiones con información.
+          </p>
+
+
+          <ul>
+
+            <li data-i18n="segmentos.premium.b1">
+              Catálogo detallado
+            </li>
+
+            <li data-i18n="segmentos.premium.b2">
+              Historial de clientes
+            </li>
+
+            <li data-i18n="segmentos.premium.b3">
+              Reportes para decidir
+            </li>
+
+          </ul>
+
+
+          <a
+            href="https://petstock-frontend.onrender.com/register?segment=premium"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-dark"
+            data-i18n="segmentos.premium.cta"
+          >
+            Quiero ordenar mi catálogo
+          </a>
+
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <p
+      class="segments-note"
+      data-i18n="segmentos.note"
+    >
+      Al registrarte, PetStock puede adaptar la experiencia inicial al tipo de tienda que administras.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     PRICING
+========================================================= -->
+
+<section
+  id="precios"
+  class="pricing-section"
+>
+
+  <div class="contenedor">
+
+    <div class="section-heading section-heading--center">
+
+      <span
+        class="section-tag"
+        data-i18n="precios.tag"
+      >
+        PRICING
+      </span>
+
+      <h2 data-i18n="precios.title">
+        Un plan simple, pensado para tu tienda.
+      </h2>
+
+      <p data-i18n="precios.subtitle">
+        Todo incluido, siempre.
+      </p>
+
+    </div>
+
+
+<article class="pricing-card">
+
+  <div class="pricing-card__top">
+
+    <span
+      data-i18n="precios.plan"
+    >
+      PETSTOCK PLAN
+    </span>
+
+    <div class="pricing-toggle">
+
+      <button
+        type="button"
+        class="pricing-toggle__button active"
+        data-period="monthly"
+        data-i18n="precios.monthly"
+      >
+        Mensual
+      </button>
+
+      <button
+        type="button"
+        class="pricing-toggle__button"
+        data-period="yearly"
+        data-i18n="precios.yearly"
+      >
+        Anual
+      </button>
+
+    </div>
+
+
+    <p class="pricing-card__price">
+
+      <span id="monthly-price">
+        S/ 39.90
+      </span>
+
+      <span
+        id="yearly-price"
+        hidden
+      >
+        S/ 399.00
+      </span>
+
+      <small data-i18n="precios.period">
+        / mes
+      </small>
+
+    </p>
+
+    <p
+      id="pricing-saving"
+      class="pricing-saving"
+      data-i18n="precios.saving"
+      hidden
+    >
+      Ahorras el equivalente a 2 meses.
+    </p>
+
+  </div>
+
+
+  <ul class="pricing-card__list">
+
+    <li data-i18n="precios.f1">
+      Gestión de productos e inventario
+    </li>
+
+    <li data-i18n="precios.f2">
+      Registro de ventas y compras
+    </li>
+
+    <li data-i18n="precios.f3">
+      Alertas automáticas de stock mínimo
+    </li>
+
+    <li data-i18n="precios.f4">
+      Cierre y cuadre de caja diario
+    </li>
+
+    <li data-i18n="precios.f5">
+      Reportes y exportación en PDF
+    </li>
+
+    <li data-i18n="precios.f6">
+      Soporte por correo electrónico
+    </li>
+
+  </ul>
+
+
+    <a
+      href="#segmentos"
+      class="btn-primary pricing-card__cta"
+      data-i18n="precios.cta"
+    >
+      Empieza gratis 14 días
+    </a>
+
+
+  <p
+    class="pricing-card__note"
+    data-i18n="precios.note"
+  >
+    No credit card required · Cancel anytime
+  </p>
+
+</article>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     PRODUCT IN ACTION
+========================================================= -->
+
+<section
+  id="vistas-previas"
+  class="product-section"
+>
+
+  <div class="contenedor product__grid">
+
+    <div class="product__content">
+
+      <span
+        class="section-tag section-tag--light"
+        data-i18n="vistasPrevias.tag"
+      >
+        PETSTOCK IN ACTION
+      </span>
+
+      <h2 data-i18n="vistasPrevias.title">
+        Información clara para actuar en el momento.
+      </h2>
+
+      <p data-i18n="vistasPrevias.desc">
+        Desde el Dashboard puedes revisar alertas, registrar ventas y consultar el estado de tu tienda.
+      </p>
+
+
+      <ul class="product__list">
+
+        <li data-i18n="vistasPrevias.l1">
+          Acciones rápidas
+        </li>
+
+        <li data-i18n="vistasPrevias.l2">
+          Alertas de stock
+        </li>
+
+        <li data-i18n="vistasPrevias.l3">
+          Registro de ventas
+        </li>
+
+      </ul>
+
+    </div>
+
+
+    <div class="product__visual">
+
+      <!-- INVENTARIO -->
+
+      <img
+        src="assets/Stock.png"
+        class="product-image product-image--back"
+        alt=""
+        data-i18n-alt="vistasPrevias.stockAlt"
+        loading="lazy"
+      >
+
+
+      <!-- CAJA -->
+
+      <img
+        src="assets/Proveedor.png"
+        class="product-image product-image--side"
+        alt=""
+        data-i18n-alt="vistasPrevias.providerAlt"
+        loading="lazy"
+      >
+
+
+      <!-- DASHBOARD -->
+
+      <img
+        src="assets/Dashboard.png"
+        class="product-image product-image--front"
+        alt=""
+        data-i18n-alt="vistasPrevias.dashboardAlt"
+        loading="lazy"
+      >
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<section
+  id="videos"
+  class="videos-section"
+>
+
+  <div class="contenedor">
+
+    <div class="section-heading">
+
+      <span
+        class="section-tag"
+        data-i18n="videos.tag"
+      >
+        SEE PETSTOCK IN ACTION
+      </span>
+
+      <h2 data-i18n="videos.title">
+        Conoce el producto y al equipo.
+      </h2>
+
+      <p data-i18n="videos.subtitle">
+        Dos videos para entender cómo funciona PetStock y quiénes lo construyeron.
+      </p>
+
+    </div>
+
+
+    <div class="videos-grid">
+
+
+      <article class="video-card">
+
+        <div class="video-card__header">
+
+          <span data-i18n="videos.product.label">
+            ABOUT THE PRODUCT
+          </span>
+
+          <h3 data-i18n="videos.product.title">
+            Conoce PetStock
+          </h3>
+
+        </div>
+
+
+        <div class="video-wrapper">
+
+
+          <div
+            id="product-video-placeholder"
+            class="video-placeholder"
+          >
+            <span data-i18n="videos.comingSoon">
+              Video coming soon
+            </span>
+          </div>
+
+
+
+          <iframe
+            id="product-video"
+            title=""
+            data-i18n-title="videos.product.iframeTitle"
+            loading="lazy"
+            allowfullscreen
+            hidden
+          ></iframe>
+
+        </div>
+
+      </article>
+
+
+
+      <article class="video-card">
+
+        <div class="video-card__header">
+
+          <span data-i18n="videos.team.label">
+            ABOUT THE TEAM
+          </span>
+
+          <h3 data-i18n="videos.team.title">
+            Conoce al equipo
+          </h3>
+
+        </div>
+
+
+        <div class="video-wrapper">
+
+    
+          <div
+            id="team-video-placeholder"
+            class="video-placeholder"
+          >
+            <span data-i18n="videos.comingSoon">
+              Video coming soon
+            </span>
+          </div>
+
+
+     
+          <iframe
+            id="team-video"
+            title=""
+            data-i18n-title="videos.team.iframeTitle"
+            loading="lazy"
+            allowfullscreen
+            hidden
+          ></iframe>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     FINAL CTA
+========================================================= -->
+
+<section
+  class="final-cta"
+>
+
+  <div class="contenedor final-cta__content">
+
+    <span
+      class="section-tag"
+      data-i18n="cta.tag"
+    >
+      START TODAY
+    </span>
+
+    <h2 data-i18n="cta.title">
+      Empieza a ordenar la información de tu tienda.
+    </h2>
+
+    <p data-i18n="cta.text">
+      Crea tu cuenta y registra los productos que necesitas controlar desde un solo lugar.
+    </p>
+
+    <a
+      href="#segmentos"
+      class="btn-primary"
+      data-i18n="cta.button"
+    >
+      Create account
+    </a>
+
+    <p class="cta-login">
+      <span data-i18n="cta.loginText">
+        Already have an account?
+      </span>
+
+      <a
+        href="https://petstock-frontend.onrender.com/login"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n="cta.loginLink"
+      >
+        Sign in
+      </a>
+    </p>
+
+    <div class="cta-demo" aria-hidden="true">
+      <div class="cta-demo__head"><i></i><i></i><i></i><b>Inventario</b></div>
+      <ul class="cta-demo__list">
+        <li><span class="cta-demo__thumb">A</span><em>Alimento Premium</em><span class="cta-demo__bar"><u style="width:12%" class="is-low"></u></span><b class="is-low">3</b></li>
+        <li><span class="cta-demo__thumb">B</span><em>Arena sanitaria</em><span class="cta-demo__bar"><u style="width:68%"></u></span><b>34</b></li>
+        <li><span class="cta-demo__thumb">C</span><em>Collar ajustable</em><span class="cta-demo__bar"><u style="width:45%"></u></span><b>18</b></li>
+        <li><span class="cta-demo__thumb">D</span><em>Snack dental</em><span class="cta-demo__bar"><u style="width:84%"></u></span><b>52</b></li>
+      </ul>
+      <div class="cta-demo__chart">
+        <u style="height:38%"></u><u style="height:55%"></u><u style="height:42%"></u><u style="height:70%"></u><u style="height:60%"></u><u style="height:92%"></u><u style="height:75%"></u>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<section
+  id="faq"
+  class="faq-section"
+>
+
+  <div class="contenedor faq__contenedor">
+
+    <span
+      class="section-tag"
+      data-i18n="faq.tag"
+    >
+      FREQUENTLY ASKED QUESTIONS
+    </span>
+
+    <h2
+      class="faq__titulo"
+      data-i18n="faq.title"
+    >
+      Respuestas antes de empezar.
+    </h2>
+
+
+    <div class="faq__lista">
+
+      <!-- FAQ 1 -->
+
+      <div class="faq__item">
+
+        <button
+          class="faq__pregunta-header"
+          type="button"
+          aria-expanded="false"
+          aria-controls="faq-answer-1"
+        >
+
+          <span
+            id="faq-question-1"
+            class="faq__pregunta"
+            data-i18n="faq.q1"
+          >
+            Does PetStock work on mobile phones?
+          </span>
+
+          <span
+            class="faq__icono"
+            aria-hidden="true"
+          >
+            +
+          </span>
+
+        </button>
+
+
+        <div
+          id="faq-answer-1"
+          class="faq__respuesta"
+          role="region"
+          aria-labelledby="faq-question-1"
+          hidden
+        >
+
+          <p data-i18n="faq.a1">
+            Yes, PetStock is a web platform.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- FAQ 2 -->
+
+      <div class="faq__item">
+
+        <button
+          class="faq__pregunta-header"
+          type="button"
+          aria-expanded="false"
+          aria-controls="faq-answer-2"
+        >
+
+          <span
+            id="faq-question-2"
+            class="faq__pregunta"
+            data-i18n="faq.q2"
+          >
+            Can I register products with minimum stock?
+          </span>
+
+          <span
+            class="faq__icono"
+            aria-hidden="true"
+          >
+            +
+          </span>
+
+        </button>
+
+
+        <div
+          id="faq-answer-2"
+          class="faq__respuesta"
+          role="region"
+          aria-labelledby="faq-question-2"
+          hidden
+        >
+
+          <p data-i18n="faq.a2">
+            You can define minimum stock levels.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- FAQ 3 -->
+
+      <div class="faq__item">
+
+        <button
+          class="faq__pregunta-header"
+          type="button"
+          aria-expanded="false"
+          aria-controls="faq-answer-3"
+        >
+
+          <span
+            id="faq-question-3"
+            class="faq__pregunta"
+            data-i18n="faq.q3"
+          >
+            Can I check my customers' purchase history?
+          </span>
+
+          <span
+            class="faq__icono"
+            aria-hidden="true"
+          >
+            +
+          </span>
+
+        </button>
+
+
+        <div
+          id="faq-answer-3"
+          class="faq__respuesta"
+          role="region"
+          aria-labelledby="faq-question-3"
+          hidden
+        >
+
+          <p data-i18n="faq.a3">
+            Yes, PetStock keeps a sales history.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- FAQ 4 -->
+
+      <div class="faq__item">
+
+        <button
+          class="faq__pregunta-header"
+          type="button"
+          aria-expanded="false"
+          aria-controls="faq-answer-4"
+        >
+
+          <span
+            id="faq-question-4"
+            class="faq__pregunta"
+            data-i18n="faq.q4"
+          >
+            Do I need technical skills to use PetStock?
+          </span>
+
+          <span
+            class="faq__icono"
+            aria-hidden="true"
+          >
+            +
+          </span>
+
+        </button>
+
+
+        <div
+          id="faq-answer-4"
+          class="faq__respuesta"
+          role="region"
+          aria-labelledby="faq-question-4"
+          hidden
+        >
+
+          <p data-i18n="faq.a4">
+            No. PetStock is designed to be simple.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="footer">
+
+  <div class="footer__contenedor">
+
+    <div class="footer__marca">
+
+      <h2
+        class="footer__logo"
+        data-i18n="footer.brand"
+      >
+        PetStock
+      </h2>
+
+      <p
+        class="footer__eslogan"
+        data-i18n="footer.slogan"
+      >
+        Simple management for pet shops.
+      </p>
+
+    </div>
+
+
+    <div class="footer__enlaces">
+
+      <ul class="footer__lista">
+
+        <li>
+          <a
+            href="#"
+            onclick="openFooterModal('terms'); return false;"
+            data-i18n="footer.terms"
+          >
+            Terms and conditions
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="#"
+            onclick="openFooterModal('help'); return false;"
+            data-i18n="footer.help"
+          >
+            Help center
+          </a>
+        </li>
+
+      </ul>
+
+
+      <ul class="footer__lista">
+
+        <li>
+          <a
+            href="#"
+            onclick="openFooterModal('privacy'); return false;"
+            data-i18n="footer.privacy"
+          >
+            Privacy policy
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="#"
+            onclick="openFooterModal('email'); return false;"
+            data-i18n="footer.email"
+          >
+            Email
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+
+    <div class="footer__copyright">
+
+      <p data-i18n="footer.copyright">
+        © 2026 PetStock
+      </p>
+
+    </div>
+
+  </div>
+
 </footer>
 
 
-<div id="footerModal" class="footer-modal">
+<!-- =========================================================
+     FOOTER MODAL
+========================================================= -->
+
+<div
+  id="footerModal"
+  class="footer-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="footerModalTitulo"
+  aria-describedby="footerModalTexto"
+  aria-hidden="true"
+>
+
   <div class="footer-modal__contenido">
 
-<button class="footer-modal__cerrar" onclick="cerrarFooterModal()">
-  &times;
-</button>
+    <button
+      id="footerModalClose"
+      class="footer-modal__cerrar"
+      type="button"
+      onclick="closeFooterModal()"
+      aria-label="Close"
+      data-i18n-aria-label="footer.modal.close"
+    >
+      &times;
+    </button>
 
-<h2 id="footerModalTitulo"></h2>
+    <h2 id="footerModalTitulo"></h2>
 
-<div id="footerModalTexto"></div>
+    <div id="footerModalTexto"></div>
 
   </div>
+
 </div>
 
+
 <script>
-  const preguntas = document.querySelectorAll('.faq__pregunta-header');
 
-  preguntas.forEach(pregunta => {
-    pregunta.addEventListener('click', () => {
+const VIDEO_URLS = {
+  product: "https://www.youtube.com/embed/dj4c4DBLbdc",
+  team: "https://www.youtube.com/embed/_8SUuAcAFlk"
+};
 
-      const itemActivo = pregunta.parentElement;
 
-      document.querySelectorAll('.faq__item').forEach(item => {
-        if (item !== itemActivo) {
-          item.classList.remove('activo');
+document.addEventListener("DOMContentLoaded", () => {
+
+  setupFaq();
+  setupVideos();
+  setupPricing();
+
+});
+
+
+
+
+function setupFaq() {
+
+  const questions =
+    document.querySelectorAll(".faq__pregunta-header");
+
+
+  questions.forEach(question => {
+
+    question.addEventListener("click", () => {
+
+      const item =
+        question.closest(".faq__item");
+
+      const answerId =
+        question.getAttribute("aria-controls");
+
+      const answer =
+        document.getElementById(answerId);
+
+      const isOpen =
+        question.getAttribute("aria-expanded") === "true";
+
+
+      /*
+       * Close all FAQ items
+       */
+
+      document
+        .querySelectorAll(".faq__item")
+        .forEach(otherItem => {
+
+          const otherButton =
+            otherItem.querySelector(
+              ".faq__pregunta-header"
+            );
+
+          const otherAnswer =
+            otherButton
+              ? document.getElementById(
+                  otherButton.getAttribute(
+                    "aria-controls"
+                  )
+                )
+              : null;
+
+
+          otherItem.classList.remove(
+            "activo"
+          );
+
+
+          if (otherButton) {
+
+            otherButton.setAttribute(
+              "aria-expanded",
+              "false"
+            );
+
+          }
+
+
+          if (otherAnswer) {
+
+            otherAnswer.hidden = true;
+
+          }
+
+        });
+
+
+      /*
+       * Open selected FAQ
+       */
+
+      if (!isOpen) {
+
+        item.classList.add(
+          "activo"
+        );
+
+        question.setAttribute(
+          "aria-expanded",
+          "true"
+        );
+
+
+        if (answer) {
+
+          answer.hidden = false;
+
         }
+
+      }
+
+    });
+
+  });
+
+}
+
+
+
+function setupVideos() {
+  const productVideo = document.getElementById("product-video");
+  const teamVideo = document.getElementById("team-video");
+
+  const productPlaceholder =
+    document.getElementById("product-video-placeholder");
+
+  const teamPlaceholder =
+    document.getElementById("team-video-placeholder");
+
+
+
+  if (VIDEO_URLS.product) {
+
+    productVideo.src = VIDEO_URLS.product;
+    productVideo.hidden = false;
+
+    if (productPlaceholder) {
+      productPlaceholder.hidden = true;
+    }
+
+  }
+
+
+  // TEAM
+  if (VIDEO_URLS.team) {
+
+    teamVideo.src = VIDEO_URLS.team;
+    teamVideo.hidden = false;
+
+    if (teamPlaceholder) {
+      teamPlaceholder.hidden = true;
+    }
+
+  }
+}
+
+/* =========================================================
+   PRICING
+========================================================= */
+
+function setupPricing() {
+
+  const buttons =
+    document.querySelectorAll(".pricing-toggle__button");
+
+  const monthlyPrice =
+    document.getElementById("monthly-price");
+
+  const yearlyPrice =
+    document.getElementById("yearly-price");
+
+  const pricingSaving =
+    document.getElementById("pricing-saving");
+
+  if (!buttons.length) {
+    return;
+  }
+
+  buttons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      const period =
+        button.dataset.period;
+
+      buttons.forEach(item => {
+        item.classList.remove("active");
       });
 
-      itemActivo.classList.toggle('activo');
+      button.classList.add("active");
+
+      if (period === "yearly") {
+
+        if (monthlyPrice) {
+          monthlyPrice.hidden = true;
+        }
+
+        if (yearlyPrice) {
+          yearlyPrice.hidden = false;
+        }
+
+        if (pricingSaving) {
+          pricingSaving.hidden = false;
+        }
+
+      } else {
+
+        if (monthlyPrice) {
+          monthlyPrice.hidden = false;
+        }
+
+        if (yearlyPrice) {
+          yearlyPrice.hidden = true;
+        }
+
+        if (pricingSaving) {
+          pricingSaving.hidden = true;
+        }
+
+      }
+
     });
+
   });
 
-
-  const footerContenido = {
-
-    terminos: {
-      titulo: "Términos y condiciones",
-      texto: `
-        <p>Bienvenido a PetStock. Estos términos establecen las condiciones 
-        para utilizar nuestra plataforma especializada en la gestión integral de tiendas de mascotas, clínicas veterinarias y centros de grooming.</p>
-        
-        <p>El usuario se compromete a utilizar PetStock de manera responsable, garantizando la veracidad de su inventario y el cumplimiento de las normativas legales locales relacionadas con la venta de alimentos, medicinas y accesorios para animales.</p>
-        
-        <p>El uso del sistema implica la aceptación de nuestras políticas de facturación y servicio. La información de esta sección puede ser modificada periódicamente para adaptarse a nuevas actualizaciones del software.</p>
-      `
-    },
-  
-    ayuda: {
-      titulo: "Centro de ayuda",
-      texto: `
-        <p>¿Necesitas ayuda para potenciar tu negocio con PetStock?</p>
-        
-        <p>Aquí podrás encontrar tutoriales detallados sobre cómo registrar nuevos productos (códigos de barras, fechas de caducidad), administrar el stock en tiempo real, emitir comprobantes de ventas y gestionar la agenda de citas para mascotas.</p>
-        
-        <p>Si tienes algún inconveniente técnico con tu punto de venta o reportes, puedes generar un ticket de atención con nuestro equipo de soporte.</p>
-        
-        <p><strong>Horario de atención:</strong> Lunes a viernes de 9:00 a.m. a 6:00 p.m. (Soporte prioritario para cuentas Premium).</p>
-      `
-    },
-  
-    privacidad: {
-      titulo: "Política de privacidad",
-      texto: `
-        <p>En PetStock nos tomamos muy en serio la seguridad de la información comercial de tu tienda y los datos personales de tus clientes.</p>
-        
-        <p>Toda la información registrada en la plataforma (historiales de compras, perfiles de mascotas, datos de proveedores y métricas de ventas) viaja de forma encriptada y se utiliza exclusivamente para el correcto funcionamiento y mejora de la herramienta.</p>
-        
-        <p>PetStock garantiza que nunca compartirá ni venderá tu base de datos a terceros. Esta política cumple con los estándares actuales de protección de datos.</p>
-      `
-    },
-  
-    correo: {
-      titulo: "Contacto",
-      texto: `
-        <p>Si tienes alguna consulta comercial, sugerencias para nuevas funcionalidades o necesitas asistencia con la implementación en tu local, comunícate con nosotros.</p>
-        
-        <p><strong>Correo electrónico:</strong> 
-        soporte@petstock.com</p>
-
-        <p><strong>Teléfono / WhatsApp:</strong> 
-        +51 999 999 999</p>
-        
-      `
-      
-    }
-  
-  };
+}
 
 
-  function abrirFooterModal(tipo) {
+/* =========================================================
+   FOOTER MODALS
+========================================================= */
 
-    const modal = document.getElementById("footerModal");
-    const titulo = document.getElementById("footerModalTitulo");
-    const texto = document.getElementById("footerModalTexto");
+let lastFooterTrigger = null;
+let footerModalKeydownHandler = null;
 
-    const contenido = footerContenido[tipo];
 
-    if (!contenido) return;
+function openFooterModal(type) {
 
-    titulo.textContent = contenido.titulo;
-    texto.innerHTML = contenido.texto;
+  const modal =
+    document.getElementById("footerModal");
 
-    modal.classList.add("footer-modal--activo");
+  const title =
+    document.getElementById("footerModalTitulo");
 
-    document.body.style.overflow = "hidden";
+  const content =
+    document.getElementById("footerModalTexto");
+
+
+  const titleElement =
+    document.querySelector(
+      `[data-i18n="footer.modal.${type}_title"]`
+    );
+
+  const contentElement =
+    document.querySelector(
+      `[data-i18n="footer.modal.${type}_text_html"]`
+    );
+
+
+  if (
+    !modal ||
+    !title ||
+    !content ||
+    !titleElement ||
+    !contentElement
+  ) {
+    return;
   }
 
 
-  function cerrarFooterModal() {
+  title.textContent =
+    titleElement.textContent;
 
-    const modal = document.getElementById("footerModal");
+  content.innerHTML =
+    contentElement.innerHTML;
 
-    modal.classList.remove("footer-modal--activo");
 
-    document.body.style.overflow = "";
+  lastFooterTrigger =
+    document.activeElement;
+
+
+  modal.classList.add(
+    "footer-modal--activo"
+  );
+
+  modal.setAttribute(
+    "aria-hidden",
+    "false"
+  );
+
+  document.body.style.overflow =
+    "hidden";
+
+
+  const closeButton =
+    document.getElementById(
+      "footerModalClose"
+    );
+
+
+  if (closeButton) {
+    closeButton.focus();
   }
 
-  document.getElementById("footerModal").addEventListener("click", function(event) {
 
-    if (event.target === this) {
-      cerrarFooterModal();
+  /*
+   * Focus trap
+   */
+
+  footerModalKeydownHandler =
+    function(event) {
+
+      if (
+        event.key !== "Tab"
+      ) {
+        return;
+      }
+
+
+      const focusable =
+        modal.querySelectorAll(
+          `
+          a[href],
+          button:not([disabled]),
+          textarea:not([disabled]),
+          input:not([disabled]),
+          select:not([disabled]),
+          [tabindex]:not([tabindex="-1"])
+          `
+        );
+
+
+      if (!focusable.length) {
+        return;
+      }
+
+
+      const first =
+        focusable[0];
+
+      const last =
+        focusable[
+          focusable.length - 1
+        ];
+
+
+      if (
+        event.shiftKey &&
+        document.activeElement === first
+      ) {
+
+        event.preventDefault();
+
+        last.focus();
+
+      } else if (
+        !event.shiftKey &&
+        document.activeElement === last
+      ) {
+
+        event.preventDefault();
+
+        first.focus();
+
+      }
+
+    };
+
+
+  document.addEventListener(
+    "keydown",
+    footerModalKeydownHandler
+  );
+
+}
+
+
+function closeFooterModal() {
+
+  const modal =
+    document.getElementById(
+      "footerModal"
+    );
+
+
+  if (!modal) {
+    return;
+  }
+
+
+  modal.classList.remove(
+    "footer-modal--activo"
+  );
+
+  modal.setAttribute(
+    "aria-hidden",
+    "true"
+  );
+
+  document.body.style.overflow =
+    "";
+
+
+  
+  if (
+    footerModalKeydownHandler
+  ) {
+
+    document.removeEventListener(
+      "keydown",
+      footerModalKeydownHandler
+    );
+
+    footerModalKeydownHandler =
+      null;
+
+  }
+
+  if (
+    lastFooterTrigger &&
+    typeof lastFooterTrigger.focus === "function"
+  ) {
+
+    lastFooterTrigger.focus();
+
+  }
+
+}
+
+document
+  .getElementById("footerModal")
+  .addEventListener("click", event => {
+
+    if (
+      event.target ===
+      event.currentTarget
+    ) {
+      closeFooterModal();
     }
 
   });
 
 
-  document.addEventListener("keydown", function(event) {
+document.addEventListener("keydown", event => {
 
-    if (event.key === "Escape") {
-      cerrarFooterModal();
+  if (event.key === "Escape") {
+
+    const modal =
+      document.getElementById("footerModal");
+
+    if (
+      modal.classList.contains(
+        "footer-modal--activo"
+      )
+    ) {
+      closeFooterModal();
     }
 
-  });
+  }
+
+});
+
 </script>
 
-  <!-- SCRIPT DE INTERNACIONALIZACIÓN (i18n) -->
-  <script src="assets/i18n/i18n.js"></script>
+
+<script>
+(function () {
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var sel = ".problem__main,.problem__card,.beneficio,.testimonial-card,.segment-card,.pricing-card,.faq-item,.section-heading,.problem__heading";
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        var t = e.target;
+        t.classList.add("is-visible");
+        io.unobserve(t);
+        setTimeout(function () {
+          t.classList.remove("reveal", "is-visible");
+          t.style.transitionDelay = "";
+        }, 900);
+      }
+    });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  document.querySelectorAll(sel).forEach(function (el, i) {
+    el.classList.add("reveal");
+    el.style.transitionDelay = ((i % 3) * 80) + "ms";
+    io.observe(el);
+  });
+})();
+</script>
+<script src="assets/i18n/i18n.js"></script>
 
 </body>
 </html>

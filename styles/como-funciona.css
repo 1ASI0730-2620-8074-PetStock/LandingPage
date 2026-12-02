@@ -1,61 +1,351 @@
-/* ==========================================================================
-   COMO FUNCIONA — Pasos de uso de PetStock
-   ========================================================================== */
 
-#como-funciona {
-  background-color: var(--color-fondo-alterno);
-  padding-block: var(--sp-6);
+/* =========================================================
+   HOW IT WORKS
+========================================================= */
+
+.how-section {
+  padding: 110px 0 120px;
+  background: #f8f5ef;
 }
 
-.como-funciona__encabezado {
-  text-align: center;
-  margin-bottom: var(--sp-5);
+
+/* =========================================================
+   SECTION HEADER
+========================================================= */
+
+.how-section__heading {
+  max-width: 900px;
+  margin-bottom: 75px;
 }
 
-.como-funciona__encabezado p {
-  margin-inline: auto;
+.how-section__heading h2 {
+  max-width: 900px;
 }
 
-.como-funciona__grid {
+
+/* =========================================================
+   STEP
+========================================================= */
+
+.how-step {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: var(--sp-3);
-}
 
-.paso {
-  background-color: var(--color-blanco);
-  border: 1px solid var(--color-borde);
-  border-radius: var(--radio-borde);
-  padding: var(--sp-3);
-  text-align: center;
-  transition: transform var(--transicion);
-}
+  grid-template-columns:
+    minmax(280px, 0.75fr)
+    minmax(0, 1.25fr);
 
-.paso:hover {
-  transform: translateY(-6px);
-}
-
-.paso__numero {
-  background-color: var(--color-beige);
-  color: var(--color-primario);
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  display: flex;
   align-items: center;
-  justify-content: center;
-  font-family: var(--fuente-titulos);
+
+  gap: 70px;
+
+  padding: 55px 0;
+
+  border-top: 1px solid rgba(47, 32, 25, 0.12);
+}
+
+
+/* Alternating layout */
+
+.how-step--reverse {
+  grid-template-columns:
+    minmax(0, 1.25fr)
+    minmax(280px, 0.75fr);
+}
+
+.how-step--reverse .how-step__content {
+  order: 2;
+}
+
+.how-step--reverse .how-step__visual {
+  order: 1;
+}
+
+
+/* =========================================================
+   STEP CONTENT
+========================================================= */
+
+.how-step__content {
+  max-width: 470px;
+}
+
+.how-step__number {
+  display: inline-block;
+
+  margin-bottom: 20px;
+
+  font-family: "Roboto", sans-serif;
+
+  font-size: 0.8rem;
+
   font-weight: 700;
-  font-size: 1.25rem;
-  margin: 0 auto var(--sp-2);
+
+  letter-spacing: 0.12em;
+
+  color: #a8430a;
 }
 
-.paso h3 {
-  font-size: var(--fs-h3);
-  margin-bottom: var(--sp-1);
+.how-step__content h3 {
+  margin: 0 0 18px;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+
+  line-height: 1.1;
+
+  color: #2f2019;
 }
 
-.paso p {
-  font-size: var(--fs-small);
-  margin: 0 auto;
+.how-step__content p {
+  margin: 0;
+
+  max-width: 440px;
+
+  font-size: 1rem;
+
+  line-height: 1.7;
+
+  color: #665a53;
+}
+
+
+/* =========================================================
+   LIST
+========================================================= */
+
+.how-step__list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  margin: 28px 0 0;
+
+  padding: 0;
+
+  list-style: none;
+}
+
+.how-step__list li {
+  position: relative;
+
+  padding-left: 18px;
+
+  font-size: 0.95rem;
+
+  line-height: 1.5;
+
+  color: #4f443e;
+}
+
+.how-step__list li::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  top: 0.65em;
+
+  width: 7px;
+
+  height: 2px;
+
+  background: #c9540d;
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.how-step__visual {
+  width: 100%;
+}
+
+.how-step__image-frame {
+  width: 100%;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(47, 32, 25, 0.12);
+
+  border-radius: 18px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 20px 55px rgba(47, 32, 25, 0.10);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.how-step__image-frame:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 25px 65px rgba(47, 32, 25, 0.15);
+}
+
+.how-step__image-frame img {
+  display: block;
+
+  width: 100%;
+
+  height: auto;
+
+  max-height: 470px;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   DESKTOP
+========================================================= */
+
+@media (min-width: 1200px) {
+
+  .how-step {
+    min-height: 430px;
+
+    gap: 90px;
+  }
+
+  .how-step__image-frame {
+    max-width: 720px;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1023px) {
+
+  .how-section {
+    padding: 80px 0 90px;
+  }
+
+  .how-step,
+  .how-step--reverse {
+    grid-template-columns:
+      minmax(240px, 0.8fr)
+      minmax(0, 1.2fr);
+
+    gap: 40px;
+
+    padding: 45px 0;
+  }
+
+  .how-step__content {
+    max-width: 100%;
+  }
+
+  .how-step__content h3 {
+    font-size: 1.9rem;
+  }
+
+  .how-step__image-frame {
+    border-radius: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .how-section {
+    padding: 70px 0 80px;
+  }
+
+  .how-section__heading {
+    margin-bottom: 45px;
+  }
+
+  .how-step,
+  .how-step--reverse {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+
+    padding: 45px 0;
+  }
+
+  .how-step--reverse .how-step__content,
+  .how-step--reverse .how-step__visual {
+    order: initial;
+  }
+
+  .how-step__content {
+    width: 100%;
+
+    max-width: 100%;
+  }
+
+  .how-step__content h3 {
+    font-size: 1.75rem;
+  }
+
+  .how-step__content p {
+    font-size: 0.95rem;
+  }
+
+  .how-step__visual {
+    width: 100%;
+  }
+
+  .how-step__image-frame {
+    width: 100%;
+
+    border-radius: 12px;
+  }
+
+  .how-step__image-frame img {
+    width: 100%;
+
+    max-height: none;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .how-section {
+    padding: 55px 0 65px;
+  }
+
+  .how-step {
+    padding: 35px 0;
+  }
+
+  .how-step__number {
+    margin-bottom: 14px;
+  }
+
+  .how-step__content h3 {
+    font-size: 1.5rem;
+  }
+
+  .how-step__list {
+    margin-top: 22px;
+  }
+
 }
