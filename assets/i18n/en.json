@@ -1,78 +1,203 @@
-{
+﻿{
+  "accessibility": {
+    "skip": "Skip to content",
+    "mainNavigation": "Main navigation"
+  },
+
   "nav": {
     "beneficios": "Benefits",
     "comoFunciona": "How it works",
+    "segmentos": "For your store",
     "precios": "Pricing",
+    "videos": "Videos",
     "faq": "FAQ",
+    "login": "Sign in",
+    "testimonios": "Testimonials",
     "join": "Join"
+
   },
+
   "hero": {
-    "title": "Manage your pet shop without hassle",
-    "subtitle": "Inventory, sales, and low stock alerts organized in one single place simply and quickly.",
-    "cta": "Start free for 14 days"
+    "tag": "PETSTOCK",
+    "title": "Control your stock and sales without relying on notebooks.",
+    "subtitle": "PetStock brings products, inventory, sales, suppliers and reports together so you can manage your store with more order every day.",
+    "cta": "Start free",
+    "secondary": "See how it works →"
   },
+
+  "testimonios": {
+    "tag": "TESTIMONIALS",
+    "title": "What matters is how your store works every day.",
+    "subtitle": "A more organized experience for people who need to manage their business without complications.",
+    "t1_text": "Registering products and sales was very easy, and both flows feel well connected.",
+    "t1_name": "Danitza Curi",
+    "t1_role": "Pet store, Surco",
+    "t2_text": "Registering a purchase order is as simple as ordering on WhatsApp, with the advantage that the history is saved.",
+    "t2_name": "Gabriela Díaz",
+    "t2_role": "Specialty store, Miraflores",
+    "t3_text": "The whole flow felt clear and natural. With PetStock I centralize suppliers, customer history and PDF reports.",
+    "t3_name": "Lia Nuñez",
+    "t3_role": "Premium boutique, San Borja"
+  },
+
+  "dashboard": {
+    "welcome": "Good morning, Andrea",
+    "period": "Last 7 days",
+    "sales": "Sales",
+    "products": "Products",
+    "stock": "Stock",
+    "salesChart": "Weekly sales",
+    "alertTitle": "Stock alert",
+    "alertText": "Check products with low stock."
+  },
+
+  "problem": {
+    "tag": "THE PROBLEM",
+    "title": "When control lives on paper, problems appear too late.",
+    "mainTitle": "A product runs out and the customer leaves.",
+    "mainText": "Without a visible alert, shortages are usually detected after the sale has already been lost.",
+    "card2Title": "Sales written by hand",
+    "card2Text": "A registration error can affect your store operation.",
+    "card3Title": "Scattered data",
+    "card3Text": "Information ends up separated between spreadsheets, papers and messages.",
+    "card4Title": "Products without movement",
+    "card4Text": "Some products remain in inventory without the business detecting it in time."
+  },
+
   "beneficios": {
-    "title": "Benefits of using PetStock",
-    "subtitle": "Everything you need to manage your store without complications.",
+    "tag": "BENEFITS",
+    "title": "Everything your store needs to work better.",
+    "subtitle": "Simple tools to keep inventory, sales, customers and decisions under control.",
     "b1_title": "Inventory under control",
-    "b1_desc": "Know your stock levels at all times.",
+    "b1_desc": "Know your stock levels and detect products with low stock.",
     "b2_title": "Smart alerts",
-    "b2_desc": "Detect low stock products on time.",
+    "b2_desc": "Receive alerts before an important product runs out.",
     "b3_title": "Simpler sales",
-    "b3_desc": "Register your sales quickly and easily.",
+    "b3_desc": "Record operations and keep your store information updated.",
     "b4_title": "Data-driven decisions",
-    "b4_desc": "Identify your top and lowest moving products.",
+    "b4_desc": "Identify your fastest and slowest moving products.",
     "b5_title": "Organized customers",
-    "b5_desc": "Check information and purchase history.",
+    "b5_desc": "Check customer information and purchase history.",
     "b6_title": "More time for your business",
     "b6_desc": "Reduce manual tasks and keep everything centralized."
   },
+
   "comoFunciona": {
-    "title": "Taking control of your store is this simple",
-    "subtitle": "Simple, fast, and error-free.",
-    "p1_title": "Sign up",
-    "p1_desc": "Create your account in minutes and set up your store details.",
-    "p2_title": "Upload your catalog",
-    "p2_desc": "Register your products and set your minimum stock.",
-    "p3_title": "Sell and track inventory",
-    "p3_desc": "Record your sales. Stock updates automatically.",
-    "p4_title": "Receive timely alerts",
-    "p4_desc": "We notify you before anything runs out.",
-    "p5_title": "Make better decisions",
-    "p5_desc": "Check your reports whenever you need them."
+    "tag": "A SIMPLE FLOW",
+    "title": "Register, control and decide with your store information.",
+    "subtitle": "A clear way to manage the main tasks of your business.",
+    "p1_title": "Register your products",
+    "p1_desc": "Add categories, price, minimum stock and supplier.",
+    "p1_alt": "PetStock inventory screen",
+    "p2_title": "Register sales and purchases",
+    "p2_desc": "Every operation keeps your inventory updated.",
+    "p2_alt": "PetStock supplier and purchase screen",
+    "p3_title": "Review alerts and reports",
+    "p3_desc": "Identify shortages and review product movement.",
+    "p3_alt": "PetStock dashboard with sales and stock information"
   },
+
+  "segmentos": {
+    "tag": "FOR YOUR STORE",
+    "title": "Every store has a different way of working.",
+    "subtitle": "Choose the initial experience that best represents your business.",
+    "imagePlaceholder": "Store image coming soon",
+    "frequent": {
+      "tag": "PET SHOPS",
+      "title": "Avoid running out of the products your customers ask for most.",
+      "desc": "Control available stock, sales and replenishment to serve customers without losing opportunities.",
+      "b1": "High-rotation stock control",
+      "b2": "Replenishment alerts",
+      "b3": "Fast sales",
+      "imageAlt": "Photo of an organized pet store with animal products",
+      "cta": "I want to control my stock"
+    },
+    "premium": {
+      "tag": "SPECIALIZED STORES",
+      "title": "Know which products move and which ones need attention.",
+      "desc": "Review product behavior and make decisions with information.",
+      "b1": "Detailed catalog",
+      "b2": "Customer history",
+      "b3": "Reports for decision-making",
+      "imageAlt": "Photo of a specialized pet store for pet products",
+      "cta": "I want to organize my catalog"
+    },
+    "note": "When you register, PetStock can adapt the initial experience to the type of store you manage."
+  },
+
   "precios": {
-    "title": "A simple plan designed for your store",
-    "subtitle": "All inclusive, always.",
-    "period": "/ mo",
-    "f1": "Unlimited product and inventory management",
-    "f2": "Sales and purchases tracking",
+    "tag": "PRICING",
+    "title": "A simple plan designed for your store.",
+    "subtitle": "Everything included, always.",
+    "plan": "PETSTOCK PLAN",
+    "period": "/ month",
+    "f1": "Product and inventory management",
+    "f2": "Sales and purchase tracking",
     "f3": "Automatic minimum stock alerts",
-    "f4": "Daily cash register closing",
+    "f4": "Daily cash register closing and balancing",
     "f5": "Reports and PDF export",
     "f6": "Email support",
     "cta": "Start free for 14 days",
-    "note": "No credit card required · Cancel anytime"
+    "note": "No credit card required · Cancel anytime",
+    "monthly": "Monthly",
+    "yearly": "Annual",
+    "saving": "You save the equivalent of 2 months."
   },
+
   "vistasPrevias": {
-    "title": "Clear information to act on the spot.",
-    "desc": "From the Dashboard you can review alerts, record sales, and check your store status without flipping through notebooks.",
+    "tag": "PETSTOCK IN ACTION",
+    "title": "Clear information to act in the moment.",
+    "desc": "From the Dashboard you can review alerts, record sales and check your store status.",
     "l1": "Quick actions",
     "l2": "Stock alerts",
-    "l3": "Sales tracking"
+    "l3": "Sales tracking",
+    "stockAlt": "PetStock stock screen",
+    "providerAlt": "PetStock supplier screen",
+    "dashboardAlt": "PetStock dashboard"
   },
+
+  "videos": {
+    "tag": "SEE PETSTOCK IN ACTION",
+    "title": "Meet the product and the team.",
+    "subtitle": "Two videos to understand how PetStock works and who built it.",
+    "comingSoon": "Video coming soon",
+    "product": {
+      "label": "ABOUT THE PRODUCT",
+      "title": "Meet PetStock",
+      "iframeTitle": "PetStock product video",
+      "titleIframe": "PetStock product video"
+      
+    },
+    "team": {
+      "label": "ABOUT THE TEAM",
+      "title": "Meet the team",
+      "iframeTitle": "PetStock team video",
+      "titleIframe": "PetStock team video"
+    }
+  },
+
+  "cta": {
+    "tag": "START TODAY",
+    "title": "Start organizing your store information.",
+    "text": "Create your account and register the products you need to control from one place.",
+    "button": "Create account",
+    "loginText": "Already have an account?",
+    "loginLink": "Sign in"
+  },
+
   "faq": {
     "tag": "FREQUENTLY ASKED QUESTIONS",
     "title": "Answers before you start.",
     "q1": "Does PetStock work on mobile phones?",
-    "a1": "Yes, PetStock is a web platform. You can access your account from your mobile, tablet, or computer browser comfortably without installing anything extra.",
-    "q2": "Can I register products with minimum stock alerts?",
-    "a2": "Of course! When registering products, you can set a minimum stock level. The system will alert you on time when inventory drops below that threshold.",
+    "a1": "Yes. PetStock is a web platform, so you can access your account from a mobile phone, tablet or computer browser.",
+    "q2": "Can I register products with minimum stock?",
+    "a2": "Yes. When registering products, you can define a minimum stock level. The system can alert you when inventory falls below that level.",
     "q3": "Can I check my customers' purchase history?",
-    "a3": "Yes, PetStock keeps a complete sales history. You can look up customer info and past purchases to keep everything organized and make data-driven decisions.",
+    "a3": "Yes. PetStock keeps sales information so you can consult customer data and previous purchases.",
     "q4": "Do I need technical skills to use PetStock?",
-    "a4": "Not at all. We designed the interface with clear colors and readable fonts to make store management very intuitive."
+    "a4": "No. PetStock is designed with a simple interface so store management is easy to understand."
   },
+
   "footer": {
     "brand": "PetStock",
     "slogan": "Simple management for pet shops.",
@@ -80,6 +205,21 @@
     "help": "Help center",
     "privacy": "Privacy policy",
     "email": "Email",
-    "copyright": "© 2026 PetStock"
+    "copyright": "© 2026 PetStock",
+
+    "modal": {
+      "close": "Close",
+      "terms_title": "Terms and conditions",
+      "terms_text_html": "<p>PetStock is provided as a web platform for store management. Users are responsible for providing truthful information and using the platform responsibly.</p><p>Users must respect applicable laws and regulations and must not use PetStock to process information or activities in an unlawful or unauthorized manner.</p><p>PetStock follows professional principles based on honesty, privacy, responsible use of technology and accountability.</p>",
+
+      "help_title": "Help center",
+      "help_text_html": "<p>If you need help using PetStock, review the available product flows or contact the support team through the configured support channel.</p><p>You can ask for assistance with inventory, sales, purchases, reports and other platform features.</p>",
+
+      "privacy_title": "Privacy policy",
+      "privacy_text_html": "<p>PetStock treats store and customer information as private business information.</p><p>Information collected through the platform is used to provide and improve the service. PetStock does not sell users' business information.</p><p>Users should avoid entering sensitive information that is not necessary for the operation of the service.</p>",
+
+      "email_title": "Contact",
+      "email_text_html": "<p>For commercial questions, suggestions or assistance, contact the PetStock team through the support email configured by the project.</p><p><strong>Email:</strong> soporte@petstock.com</p>"
+    }
   }
 }
