@@ -1339,9 +1339,7 @@
 </section>
 
 
-<!-- =========================================================
-     VIDEOS
-========================================================= -->
+
 
 <section
   id="videos"
@@ -1530,15 +1528,6 @@
   </div>
 
 </section>
-
-
-<!-- =========================================================
-     FAQ
-========================================================= -->
-
-<!-- =========================================================
-     FAQ
-========================================================= -->
 
 <section
   id="faq"
@@ -1889,7 +1878,7 @@
 <script>
 
 const VIDEO_URLS = {
-  product: "",
+  product: "https://www.youtube.com/embed/dj4c4DBLbdc",
   team: "https://www.youtube.com/embed/_8SUuAcAFlk"
 };
 
@@ -1903,9 +1892,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
-/* =========================================================
-   FAQ
-========================================================= */
+
 
 function setupFaq() {
 
@@ -2008,9 +1995,6 @@ function setupFaq() {
 }
 
 
-/* =========================================================
-   VIDEOS
-========================================================= */
 
 function setupVideos() {
   const productVideo = document.getElementById("product-video");
@@ -2023,7 +2007,7 @@ function setupVideos() {
     document.getElementById("team-video-placeholder");
 
 
-  // PRODUCT
+
   if (VIDEO_URLS.product) {
 
     productVideo.src = VIDEO_URLS.product;
