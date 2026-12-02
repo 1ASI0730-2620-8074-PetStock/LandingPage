@@ -6,6 +6,10 @@
   overflow: hidden;
 }
 
+.section-tag--light {
+  color: var(--color-beige);
+}
+
 .product__grid {
   display: grid;
 
