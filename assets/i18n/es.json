@@ -1,4 +1,4 @@
-{
+﻿{
   "accessibility": {
     "skip": "Saltar al contenido",
     "mainNavigation": "Navegación principal"
@@ -39,15 +39,15 @@
     "tag": "TESTIMONIOS",
     "title": "Lo que importa es cómo trabaja tu tienda cada día.",
     "subtitle": "Una experiencia más ordenada para quienes necesitan controlar su negocio sin complicaciones.",
-    "t1_text": "Ahora puedo revisar mi stock antes de que un producto se termine.",
-    "t1_name": "Andrea",
-    "t1_role": "Dueña de pet shop",
-    "t2_text": "Tener las ventas y productos en un mismo lugar hace mucho más simple la operación.",
-    "t2_name": "Carlos",
-    "t2_role": "Administrador de tienda",
-    "t3_text": "Los reportes me ayudan a entender qué productos necesitan atención.",
-    "t3_name": "Valeria",
-    "t3_role": "Administradora de tienda"
+    "t1_text": "Registrar productos y ventas me resultó muy fácil, y los dos flujos se sienten bien conectados.",
+    "t1_name": "Danitza Curi",
+    "t1_role": "Tienda de mascotas, Surco",
+    "t2_text": "Registrar una orden de compra es tan sencillo como pedir por WhatsApp, con la ventaja de que el historial queda guardado.",
+    "t2_name": "Gabriela Díaz",
+    "t2_role": "Tienda especializada, Miraflores",
+    "t3_text": "Todo el recorrido me pareció claro y natural. Con PetStock centralizo proveedores, historial de clientes y reportes en PDF.",
+    "t3_name": "Lia Nuñez",
+    "t3_role": "Boutique premium, San Borja"
 },
 
   "problem": {

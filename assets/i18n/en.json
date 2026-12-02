@@ -1,4 +1,4 @@
-{
+﻿{
   "accessibility": {
     "skip": "Skip to content",
     "mainNavigation": "Main navigation"
@@ -29,15 +29,15 @@
     "tag": "TESTIMONIALS",
     "title": "What matters is how your store works every day.",
     "subtitle": "A more organized experience for people who need to manage their business without complications.",
-    "t1_text": "Now I can check my stock before a product runs out.",
-    "t1_name": "Andrea",
-    "t1_role": "Pet shop owner",
-    "t2_text": "Having sales and products in one place makes daily operations much simpler.",
-    "t2_name": "Carlos",
-    "t2_role": "Store manager",
-    "t3_text": "Reports help me understand which products need attention.",
-    "t3_name": "Valeria",
-    "t3_role": "Store administrator"
+    "t1_text": "Registering products and sales was very easy, and both flows feel well connected.",
+    "t1_name": "Danitza Curi",
+    "t1_role": "Pet store, Surco",
+    "t2_text": "Registering a purchase order is as simple as ordering on WhatsApp, with the advantage that the history is saved.",
+    "t2_name": "Gabriela Díaz",
+    "t2_role": "Specialty store, Miraflores",
+    "t3_text": "The whole flow felt clear and natural. With PetStock I centralize suppliers, customer history and PDF reports.",
+    "t3_name": "Lia Nuñez",
+    "t3_role": "Premium boutique, San Borja"
   },
 
   "dashboard": {

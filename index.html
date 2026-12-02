@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -50,6 +50,11 @@
     href="https://fonts.gstatic.com"
     crossorigin
   >
+  
+
+  <link rel="icon" type="image/png" href="assets/logo-petstock.png">
+
+
 
   <link
     href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&display=swap"
@@ -66,6 +71,7 @@
   <link rel="stylesheet" href="styles/final-cta.css">
   <link rel="stylesheet" href="styles/faq.css">
   <link rel="stylesheet" href="styles/footer.css">
+<link rel="stylesheet" href="styles/overrides.css">
 </head>
 
 <body>
@@ -95,14 +101,9 @@
   aria-label="Main navigation"
   data-i18n-aria-label="accessibility.mainNavigation"
 >
-
-  <a
-    href="#hero"
-    class="nav-logo"
-    aria-label="PetStock home"
-  >
-    <span>PetStock</span>
-  </a>
+<a href="#hero" class="nav-logo" aria-label="PetStock home">
+  <img src="assets/logo-petstock-cropped.png" alt="PetStock" class="nav-logo__image">
+</a>
 
   <div class="nav-collapse">
     <ul>
@@ -276,68 +277,12 @@
 
         <div class="dashboard-preview">
 
-          <div class="dashboard-top">
-            <div>
-              <small data-i18n="dashboard.welcome">
-                Good morning, Andrea
-              </small>
-
-              <strong>Dashboard</strong>
-            </div>
-
-            <span data-i18n="dashboard.period">
-              Last 7 days
-            </span>
-          </div>
-
-          <div class="dashboard-stats">
-
-            <div>
-              <small data-i18n="dashboard.sales">
-                Sales
-              </small>
-              <strong>S/ 1,284</strong>
-            </div>
-
-            <div>
-              <small data-i18n="dashboard.products">
-                Products
-              </small>
-              <strong>18</strong>
-            </div>
-
-            <div>
-              <small data-i18n="dashboard.stock">
-                Stock
-              </small>
-              <strong>8 / 14</strong>
-            </div>
-
-          </div>
-
-          <div class="dashboard-chart">
-
-            <div class="chart-label">
-              <span data-i18n="dashboard.salesChart">
-                Weekly sales
-              </span>
-            </div>
-
-            <div class="chart-line">
-              <span></span>
-            </div>
-
-          </div>
-
-          <div class="dashboard-alert">
-            <strong data-i18n="dashboard.alertTitle">
-              Stock alert
-            </strong>
-
-            <span data-i18n="dashboard.alertText">
-              Check products with low stock.
-            </span>
-          </div>
+          <img
+            src="assets/images/dashboard.webp"
+            alt=""
+            data-i18n-alt="vistasPrevias.dashboardAlt"
+            class="hero-dashboard-image"
+          >
 
         </div>
 
@@ -348,7 +293,6 @@
   </div>
 
 </section>
-
 
 <!-- =========================================================
      PROBLEM
@@ -381,6 +325,7 @@
 
       <article class="problem__main">
 
+        <div class="problem__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8L12 3 3 8v8l9 5 9-5V8Z"/><path d="M9 11l6 4M15 11l-6 4"/></svg></div>
         <span>01</span>
 
         <h3 data-i18n="problem.mainTitle">
@@ -398,6 +343,7 @@
 
         <article class="problem__card">
 
+          <div class="problem__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="M13.5 6.5l4 4"/></svg></div>
           <span>02</span>
 
           <h3 data-i18n="problem.card2Title">
@@ -413,6 +359,7 @@
 
         <article class="problem__card">
 
+          <div class="problem__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M14 6.5h3a2 2 0 0 1 2 2V11M10 17.5H7a2 2 0 0 1-2-2V13"/></svg></div>
           <span>03</span>
 
           <h3 data-i18n="problem.card3Title">
@@ -428,6 +375,7 @@
 
         <article class="problem__card">
 
+          <div class="problem__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
           <span>04</span>
 
           <h3 data-i18n="problem.card4Title">
@@ -659,17 +607,18 @@
           class="testimonial-card__text"
           data-i18n="testimonios.t1_text"
         >
-          Ahora puedo revisar mi stock antes de que un producto se termine.
+          Registrar productos y ventas me resultó muy fácil, y los dos flujos se sienten bien conectados.
         </p>
 
         <div class="testimonial-card__author">
 
+          <i class="avatar avatar--1" aria-hidden="true">DC</i>
           <strong data-i18n="testimonios.t1_name">
-            Andrea
+            Danitza Curi
           </strong>
 
           <span data-i18n="testimonios.t1_role">
-            Dueña de pet shop
+            Tienda de mascotas, Surco
           </span>
 
         </div>
@@ -691,17 +640,18 @@
           class="testimonial-card__text"
           data-i18n="testimonios.t2_text"
         >
-          Tener las ventas y productos en un mismo lugar hace mucho más simple la operación.
+          Registrar una orden de compra es tan sencillo como pedir por WhatsApp, con la ventaja de que el historial queda guardado.
         </p>
 
         <div class="testimonial-card__author">
 
+          <i class="avatar avatar--2" aria-hidden="true">GD</i>
           <strong data-i18n="testimonios.t2_name">
-            Carlos
+            Gabriela Díaz
           </strong>
 
           <span data-i18n="testimonios.t2_role">
-            Administrador de tienda
+            Tienda especializada, Miraflores
           </span>
 
         </div>
@@ -723,17 +673,18 @@
           class="testimonial-card__text"
           data-i18n="testimonios.t3_text"
         >
-          Los reportes me ayudan a entender qué productos necesitan atención.
+          Todo el recorrido me pareció claro y natural. Con PetStock centralizo proveedores, historial de clientes y reportes en PDF.
         </p>
 
         <div class="testimonial-card__author">
 
+          <i class="avatar avatar--3" aria-hidden="true">LN</i>
           <strong data-i18n="testimonios.t3_name">
-            Valeria
+            Lia Nuñez
           </strong>
 
           <span data-i18n="testimonios.t3_role">
-            Administradora de tienda
+            Boutique premium, San Borja
           </span>
 
         </div>
@@ -747,9 +698,6 @@
 </section>
 
 
-<!-- =========================================================
-     HOW IT WORKS
-========================================================= -->
 
 <section
   id="como-funciona"
@@ -758,7 +706,8 @@
 
   <div class="contenedor">
 
-    <div class="section-heading">
+
+    <div class="section-heading how-section__heading">
 
       <span
         class="section-tag"
@@ -768,98 +717,190 @@
       </span>
 
       <h2 data-i18n="comoFunciona.title">
-        Registra, controla y decide con información de tu tienda.
+        Register, control and decide with your store information.
       </h2>
 
       <p data-i18n="comoFunciona.subtitle">
-        Una forma clara de llevar las tareas principales de tu negocio.
+        A clear way to manage the main tasks of your business.
       </p>
 
     </div>
 
 
-    <div class="steps-grid">
+    <!-- =====================================================
+         STEP 01
+    ====================================================== -->
 
-      <article class="step-card">
+    <article class="how-step">
 
-        <span class="step-number">01</span>
+      <div class="how-step__content">
 
-        <div>
-          <h3 data-i18n="comoFunciona.p1_title">
-            Registra tus productos
-          </h3>
+        <span class="how-step__number">
+          01
+        </span>
 
-          <p data-i18n="comoFunciona.p1_desc">
-            Añade categorías, precio, stock mínimo y proveedor.
-          </p>
-        </div>
+        <h3 data-i18n="comoFunciona.p1_title">
+          Register your products
+        </h3>
 
-        <div class="step-preview">
+        <p data-i18n="comoFunciona.p1_desc">
+          Add categories, price, minimum stock and supplier.
+        </p>
+
+        <ul class="how-step__list">
+
+          <li data-i18n="comoFunciona.p1_item1">
+            Product information
+          </li>
+
+          <li data-i18n="comoFunciona.p1_item2">
+            Stock control
+          </li>
+
+          <li data-i18n="comoFunciona.p1_item3">
+            Supplier management
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <div class="how-step__visual">
+
+        <div class="how-step__image-frame">
+
           <img
-            src="assets/Stock.png"
+            src="assets/images/catalog.webp"
             alt=""
             data-i18n-alt="comoFunciona.p1_alt"
+            loading="lazy"
           >
+
         </div>
 
-      </article>
+      </div>
+
+    </article>
 
 
-      <article class="step-card">
+    <!-- =====================================================
+         STEP 02
+    ====================================================== -->
 
-        <span class="step-number">02</span>
+    <article class="how-step how-step--reverse">
 
-        <div>
-          <h3 data-i18n="comoFunciona.p2_title">
-            Registra ventas y compras
-          </h3>
+      <div class="how-step__content">
 
-          <p data-i18n="comoFunciona.p2_desc">
-            Cada operación mantiene actualizado el inventario.
-          </p>
-        </div>
+        <span class="how-step__number">
+          02
+        </span>
 
-        <div class="step-preview">
+        <h3 data-i18n="comoFunciona.p2_title">
+          Register sales and purchases
+        </h3>
+
+        <p data-i18n="comoFunciona.p2_desc">
+          Every operation keeps your inventory updated.
+        </p>
+
+        <ul class="how-step__list">
+
+          <li data-i18n="comoFunciona.p2_item1">
+            Register sales
+          </li>
+
+          <li data-i18n="comoFunciona.p2_item2">
+            Manage purchases
+          </li>
+
+          <li data-i18n="comoFunciona.p2_item3">
+            Keep stock updated
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <div class="how-step__visual">
+
+        <div class="how-step__image-frame">
+
           <img
-            src="assets/Proveedor.png"
+            src="assets/images/cash-register.webp"
             alt=""
             data-i18n-alt="comoFunciona.p2_alt"
+            loading="lazy"
           >
+
         </div>
 
-      </article>
+      </div>
+
+    </article>
 
 
-      <article class="step-card">
+    <!-- =====================================================
+         STEP 03
+    ====================================================== -->
 
-        <span class="step-number">03</span>
+    <article class="how-step">
 
-        <div>
-          <h3 data-i18n="comoFunciona.p3_title">
-            Revisa alertas y reportes
-          </h3>
+      <div class="how-step__content">
 
-          <p data-i18n="comoFunciona.p3_desc">
-            Identifica faltantes y revisa el movimiento de tus productos.
-          </p>
-        </div>
+        <span class="how-step__number">
+          03
+        </span>
 
-        <div class="step-preview">
+        <h3 data-i18n="comoFunciona.p3_title">
+          Review alerts and reports
+        </h3>
+
+        <p data-i18n="comoFunciona.p3_desc">
+          Identify shortages and review product movement.
+        </p>
+
+        <ul class="how-step__list">
+
+          <li data-i18n="comoFunciona.p3_item1">
+            Stock alerts
+          </li>
+
+          <li data-i18n="comoFunciona.p3_item2">
+            Business reports
+          </li>
+
+          <li data-i18n="comoFunciona.p3_item3">
+            Product movement
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <div class="how-step__visual">
+
+        <div class="how-step__image-frame">
+
           <img
-            src="assets/Dashboard.png"
+            src="assets/images/inventory-alerts.webp"
             alt=""
             data-i18n-alt="comoFunciona.p3_alt"
+            loading="lazy"
           >
+
         </div>
 
-      </article>
+      </div>
 
-    </div>
+    </article>
 
   </div>
 
 </section>
-
+```
 
 <!-- =========================================================
      SEGMENTS
@@ -909,7 +950,7 @@
           -->
 
           <img
-            src="assets/images/petshop-store.webp"
+            src="assets/images/frequent-store.webp"
             alt=""
             data-i18n-alt="segmentos.frequent.imageAlt"
             class="segment-image"
@@ -1237,6 +1278,7 @@
         Desde el Dashboard puedes revisar alertas, registrar ventas y consultar el estado de tu tienda.
       </p>
 
+
       <ul class="product__list">
 
         <li data-i18n="vistasPrevias.l1">
@@ -1258,25 +1300,36 @@
 
     <div class="product__visual">
 
+      <!-- INVENTARIO -->
+
       <img
         src="assets/Stock.png"
         class="product-image product-image--back"
         alt=""
         data-i18n-alt="vistasPrevias.stockAlt"
+        loading="lazy"
       >
+
+
+      <!-- CAJA -->
 
       <img
         src="assets/Proveedor.png"
         class="product-image product-image--side"
         alt=""
         data-i18n-alt="vistasPrevias.providerAlt"
+        loading="lazy"
       >
+
+
+      <!-- DASHBOARD -->
 
       <img
         src="assets/Dashboard.png"
         class="product-image product-image--front"
         alt=""
         data-i18n-alt="vistasPrevias.dashboardAlt"
+        loading="lazy"
       >
 
     </div>
@@ -1460,6 +1513,19 @@
         Sign in
       </a>
     </p>
+
+    <div class="cta-demo" aria-hidden="true">
+      <div class="cta-demo__head"><i></i><i></i><i></i><b>Inventario</b></div>
+      <ul class="cta-demo__list">
+        <li><span class="cta-demo__thumb">A</span><em>Alimento Premium</em><span class="cta-demo__bar"><u style="width:12%" class="is-low"></u></span><b class="is-low">3</b></li>
+        <li><span class="cta-demo__thumb">B</span><em>Arena sanitaria</em><span class="cta-demo__bar"><u style="width:68%"></u></span><b>34</b></li>
+        <li><span class="cta-demo__thumb">C</span><em>Collar ajustable</em><span class="cta-demo__bar"><u style="width:45%"></u></span><b>18</b></li>
+        <li><span class="cta-demo__thumb">D</span><em>Snack dental</em><span class="cta-demo__bar"><u style="width:84%"></u></span><b>52</b></li>
+      </ul>
+      <div class="cta-demo__chart">
+        <u style="height:38%"></u><u style="height:55%"></u><u style="height:42%"></u><u style="height:70%"></u><u style="height:60%"></u><u style="height:92%"></u><u style="height:75%"></u>
+      </div>
+    </div>
 
   </div>
 
@@ -2292,6 +2358,30 @@ document.addEventListener("keydown", event => {
 </script>
 
 
+<script>
+(function () {
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var sel = ".problem__main,.problem__card,.beneficio,.testimonial-card,.segment-card,.pricing-card,.faq-item,.section-heading,.problem__heading";
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        var t = e.target;
+        t.classList.add("is-visible");
+        io.unobserve(t);
+        setTimeout(function () {
+          t.classList.remove("reveal", "is-visible");
+          t.style.transitionDelay = "";
+        }, 900);
+      }
+    });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  document.querySelectorAll(sel).forEach(function (el, i) {
+    el.classList.add("reveal");
+    el.style.transitionDelay = ((i % 3) * 80) + "ms";
+    io.observe(el);
+  });
+})();
+</script>
 <script src="assets/i18n/i18n.js"></script>
 
 </body>
